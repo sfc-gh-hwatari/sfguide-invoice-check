@@ -54,7 +54,7 @@ node facts.mjs                 # 説明ページと README に書いた数字
 ## サンプル版のしくみ
 
 - **同じ画面のコード**: 画面（`components/*-view.tsx`）は Live 版とサンプル版で同じです。サンプル版のビルドは `app/**/page.sample.tsx` を入口にし（`next.config.mjs` の `pageExtensions`）、API ルート（`app/api/**/route.ts`）は含めません。請求書と契約の詳細は、記録した ID ごとに HTML を書き出します（`generateStaticParams`）
-- **API はブラウザで答える**: `lib/sample/install.ts` が同じオリジンの `/api/*` への `fetch` を受け取り、`lib/sample/api.ts` が答えます。中身は、Live 版の API の応答を `npm run record`（`scripts/record-snapshot.mjs`）で一度記録した `lib/sample/snapshot.json`（約 410 KB。書類 39・契約 10・下書き 16）です
+- **API はブラウザで答える**: `lib/sample/install.ts` が同じオリジンの `/api/*` への `fetch` を受け取り、`lib/sample/api.ts` が答えます。中身は、Live 版の API の応答を `npm run record`（`scripts/record-snapshot.mjs`。記録に自分のユーザー名が残らないよう `RECORD_REDACT_USER=<自分のユーザー名>` を付ける）で一度記録した `lib/sample/snapshot.json`（約 410 KB。書類 39・契約 10・下書き 16）です
 - **書き込み**: 承認・保留・差し戻しと読み取り値の修正は、ブラウザのメモリ上の状態だけを変えます（再読み込みで戻ります）。Live 版では修正のたびに照合をやり直しますが、サンプル版では表示だけが変わります
 - **AI の下書き**: 指摘ごと・宛先ごと（取引先・課長）の 16 件を Live 版で一度作って記録し、先頭に「【サンプル】」を付けて返します。少し待たせて、作っている途中の表示を見せます
 - **書類の画像**: 各ページを WebP にして `public/docs/` に置いています（`data/make-docs.mjs` が PDF と同時に作ります）

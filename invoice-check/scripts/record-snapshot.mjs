@@ -1,6 +1,6 @@
 // Records the Live app's API responses into lib/sample/snapshot.json for the browser-only sample.
 //   1. Start the Live dev server (see README): ... npx next dev -p 3514
-//   2. npm run record            (BASE_URL defaults to http://localhost:3514)
+//   2. RECORD_REDACT_USER=<your Snowflake user> npm run record   (BASE_URL defaults to http://localhost:3514)
 // Calls every GET the screens use, for every document and contract, and asks the AI draft endpoint
 // once for every (invoice, finding, audience) the UI can request. Re-run after any Live change.
 import { writeFileSync } from 'node:fs';
@@ -49,7 +49,10 @@ for (const [docId, inv] of Object.entries(snap.invoices)) {
   }
 }
 
-// The real user name must not appear in the recording
-const json = JSON.stringify(snap).replace(/HWATARI/gi, '<YOUR_USER>');
+// The recorded JSON must not carry the real user name: RECORD_REDACT_USER=<your Snowflake user>.
+let json = JSON.stringify(snap);
+const redact = (process.env.RECORD_REDACT_USER ?? '').trim();
+if (/^[A-Za-z0-9_.@-]+$/.test(redact)) json = json.replace(new RegExp(redact.replace(/[.]/g, '\\.'), 'gi'), '<YOUR_USER>');
+else console.warn('RECORD_REDACT_USER is not set: check the snapshot for your user name before committing.');
 writeFileSync(OUT, json);
 log(`wrote ${OUT.pathname} (${(json.length / 1024).toFixed(0)} KB)`);
