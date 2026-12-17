@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>請求書チェック · 請求書と契約書を読み取り、発注と照合する例</title>
+<meta name="description" content="届いた請求書と契約書の PDF を Cortex AI Functions（AI_CLASSIFY・AI_EXTRACT）で読み取り、発注・検収・取引先マスタ・契約と Snowflake Scripting で照合して、例外だけを人が見る買掛金の業務アプリの例です。架空の会社の書類 49 通で、ブラウザだけで試せます。">
+<meta property="og:title" content="請求書チェック · 請求書と契約書を読み取り、発注と照合する例">
+<meta property="og:description" content="請求書を読んで、照合して、例外だけを人が見る。ブラウザだけで試せます。">
+<meta property="og:image" content="https://sfc-gh-hwatari.github.io/sfguide-invoice-check/images/invoice-price.jpg">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<style>
+:root{--bg:#f7f4ec;--surface:#fffdf8;--ink:#1c2333;--ink2:#3d4658;--muted:#6b6f7a;--line:#e0d8c5;--brand:#d9a400;--brand-ink:#1e3a8a;--navy:#1e3a8a;--deep:#14245a;--chip:#e4e9f5;--stamp:#c92a2a;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#1a1916;--surface:#23211d;--ink:#ece6d8;--ink2:#cfc8b8;--muted:#a7a091;--line:#3a362f;--brand:#f5c542;--brand-ink:#a5b8ef;--navy:#3a5bc7;--chip:#2a2b33;--stamp:#f0806f;color-scheme:dark}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.8 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic UI","Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+a{color:var(--brand-ink)}a:hover{text-decoration-thickness:2px}
+img{max-width:100%;height:auto;display:block}
+code{font-size:.92em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:18px;height:58px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none;color:var(--ink);letter-spacing:-.01em}
+.brand small{font-weight:600;color:var(--muted);font-size:12px}
+nav.links{margin-left:auto;display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+nav.links a{color:var(--ink2);text-decoration:none;font-size:13px;font-weight:650;padding:6px 10px;border-radius:8px}
+nav.links a:hover{background:var(--chip);color:var(--ink)}
+nav.links a.cta{background:var(--navy);color:#fff}
+.eyebrow{font-size:11.5px;font-weight:800;letter-spacing:.16em;color:var(--brand-ink);text-transform:uppercase}
+.hero{padding-top:64px;padding-bottom:28px}
+.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.2;letter-spacing:-.02em;margin:14px 0 18px}
+.hero h1 span{background:linear-gradient(90deg,#1e3a8a,#3557b7 55%,#c92a2a);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media (prefers-color-scheme:dark){.hero h1 span{background:linear-gradient(90deg,#a5b8ef,#c7d3f5 50%,#f5c542)}}
+.lede{font-size:16.5px;color:var(--ink2);max-width:820px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 24px}
+.btn{display:inline-flex;align-items:center;gap:8px;height:46px;padding:0 20px;border-radius:12px;font-weight:750;font-size:14.5px;text-decoration:none}
+.btn.primary{background:var(--navy);color:#fff;box-shadow:0 10px 24px -12px rgba(30,58,138,.8)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.ghost{border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+.btn small{font-weight:600;color:var(--muted);font-size:12px}
+.meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:28px}
+.meta div{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:13.5px;color:var(--ink2)}
+.meta b{display:block;font-size:11px;letter-spacing:.12em;color:var(--muted);margin-bottom:2px}
+.shot{border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 70px -34px rgba(28,35,51,.5);background:var(--surface)}
+.note{font-size:12.5px;color:var(--muted);margin-top:12px}
+.callout{margin-top:14px;border-left:4px solid var(--brand);background:color-mix(in srgb,#fde68a 26%,var(--surface));border-radius:10px;padding:12px 16px;font-size:13.5px;color:var(--ink2)}
+@media (prefers-color-scheme:dark){.callout{background:color-mix(in srgb,#f5c542 10%,var(--surface))}}
+section{padding:64px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(24px,3.4vw,34px);line-height:1.35;letter-spacing:-.015em;margin:10px 0 16px}
+.personas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:28px 0}
+.persona{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}
+.persona b{font-size:11px;letter-spacing:.12em;color:var(--brand-ink)}
+.persona p{margin:8px 0 0;font-weight:650}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.stat{border-radius:18px;padding:22px;background:linear-gradient(140deg,#14245a,#1e3a8a);color:#e8edf9}
+.stat .v{font-size:40px;font-weight:800;letter-spacing:-.02em;color:#fff;line-height:1.2}
+.stat .v small{font-size:20px;font-weight:700;color:#fde68a}
+.stat p{margin:8px 0 0;font-size:13.5px;color:#d5def5}
+.roles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:24px}
+.role{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.role h3{margin:0 0 6px;font-size:16px}.role ul{margin:6px 0 0;padding-left:20px;color:var(--ink2)}
+.terms{margin-top:18px;background:var(--surface);border:1px dashed var(--line);border-radius:14px;padding:12px 16px;font-size:13.5px;color:var(--ink2)}
+.stop{display:grid;grid-template-columns:1fr 1.35fr;gap:36px;align-items:center;margin:44px 0}
+.stop:nth-of-type(even) .txt{order:2}
+.stop h3{font-size:21px;margin:0 0 8px;letter-spacing:-.01em}
+.stop p{color:var(--ink2);margin:0 0 12px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--chip);color:var(--brand-ink);border:1px solid var(--line)}
+figure{margin:0}
+figcaption{font-size:12.5px;color:var(--muted);margin-top:10px}
+figcaption b{color:var(--ink2)}
+.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:20px}
+.more .shot{box-shadow:0 18px 40px -28px rgba(28,35,51,.45)}
+table.caps{width:100%;border-collapse:collapse;margin-top:18px;font-size:14px;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+table.caps th,table.caps td{padding:14px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.caps th{font-size:12px;color:var(--muted);letter-spacing:.06em;background:color-mix(in srgb,var(--chip) 60%,var(--surface))}
+table.caps td:first-child{font-weight:750}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px}
+.step h3{margin:0 0 8px;font-size:17px}
+pre{background:#161d33;color:#e4e9f5;border-radius:12px;padding:14px 16px;overflow:auto;font-size:12.5px;line-height:1.7}
+.step ol,.step ul{padding-left:20px;margin:8px 0;color:var(--ink2)}
+.prompt{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0;font-size:13px;color:var(--ink)}
+.credit{display:flex;gap:14px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-top:22px;font-size:14px;color:var(--ink2)}
+.credit b{color:var(--ink)}
+footer{border-top:1px solid var(--line);padding:30px 0 60px;font-size:12.5px;color:var(--muted)}
+@media (max-width:860px){.meta,.personas,.stats,.steps,.more,.roles{grid-template-columns:1fr}.stop{grid-template-columns:1fr;gap:16px}.stop:nth-of-type(even) .txt{order:0}nav.links a:not(.cta){display:none}table.caps{display:block;overflow-x:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#"><svg width="28" height="28" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#f7f3e8"/><rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.25" stroke="#1e3a8a" stroke-width="1.5" opacity="0.35"/><path d="M15 9h23l9 9v34a3 3 0 0 1-3 3H15a3 3 0 0 1-3-3V12a3 3 0 0 1 3-3Z" fill="#ffffff" stroke="#1e3a8a" stroke-width="2.6" stroke-linejoin="round"/><path d="M38 9v9h9" stroke="#1e3a8a" stroke-width="2.6" stroke-linejoin="round"/><rect x="17" y="21" width="20" height="5" rx="1.5" fill="#fde68a"/><path d="M18 23.5h18M18 31h14M18 37h10" stroke="#1e3a8a" stroke-width="2.4" stroke-linecap="round"/><circle cx="44" cy="44" r="11.5" fill="#f7f3e8" stroke="#2f7d4f" stroke-width="3"/><circle cx="44" cy="44" r="8" stroke="#2f7d4f" stroke-width="1.2" opacity="0.6"/><path d="M39.6 44.3l3.1 3.1 5.8-6.6" stroke="#2f7d4f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>請求書チェック <small>請求書と契約書を読み取り、発注と照合する例</small></a>
+  <nav class="links" aria-label="ページ内リンク">
+    <a href="#walkthrough">ウォークスルー</a><a href="#capabilities">しくみ</a><a href="#start">はじめかた</a>
+    <a href="https://github.com/sfc-gh-hwatari/sfguide-invoice-check">GitHub</a>
+    <a class="cta" href="try/">Try it</a>
+  </nav>
+</div></header>
+
+<main>
+<div class="wrap hero">
+  <div class="eyebrow">業種共通 · 経理・支払 · Cortex AI Functions（AI_EXTRACT）/ App Runtime</div>
+  <h1>請求書を読んで、照合して、<br><span>例外だけを人が見る。</span></h1>
+  <p class="lede">請求書チェックは、経理の買掛金担当が毎月行う請求書の確認を、Snowflake の中で進める業務アプリの例です。届いた PDF を <code>AI_CLASSIFY</code> で仕分け、<code>AI_EXTRACT</code> で項目と明細の表を読み取り、発注・検収・取引先マスタ・契約と Snowflake Scripting で照合します。契約書からは更新・解約予告・価格改定の条項を読み取り、期限の一覧と単価の照合に使います。架空の会社「サンプル工業株式会社」に届いた書類 39 通と契約書 10 件で、ブラウザだけで試せます。</p>
+  <div class="actions">
+    <a class="btn primary" href="try/">ブラウザで試す →</a>
+    <a class="btn ghost" href="https://github.com/sfc-gh-hwatari/sfguide-invoice-check">GitHub <small>sfc-gh-hwatari/sfguide-invoice-check</small></a>
+  </div>
+  <div class="meta">
+    <div><b>前提条件</b>ブラウザだけ。アカウントもインストールも不要です</div>
+    <div><b>所要時間</b>見て回るだけなら 5〜10 分</div>
+    <div><b>費用</b>サンプル版は無料。書類の画像も照合の結果も、ブラウザの中で表示します</div>
+  </div>
+  <figure class="shot"><img src="images/invoice-price.jpg" width="1440" height="900" alt="請求書の画面。かさね梱包資材株式会社の請求書 KS-26110097（合計 ¥481,800・要確認）。左の請求書の画像に読み取った位置の枠、右に単価（契約）の指摘（契約の料金表 1,200 円に対して請求 1,250 円・影響額 ¥10,000）と、【サンプル】と付いた取引先への確認メールの下書き"></figure>
+  <p class="note"><b>合成データ・説明用のロジックです。</b>取引先・請求書・契約書・金額・口座は、すべてスクリプトで作った架空のものです。適格請求書発行事業者の登録番号も実在しない番号で、国税庁の公表サイトとは照合していません。実在の企業・人物とは関係ありません。取引先へのメールの送信や、会計・銀行のシステムとの接続はしません。Snowflake の公式製品ではありません。</p>
+  <div class="callout"><b>AI の出力はサンプルです。</b>サンプル版の書類の仕分け（<code>AI_CLASSIFY</code>）と読み取り（<code>AI_EXTRACT</code>）の結果、確認メール・報告メモの下書き（<code>AI_COMPLETE</code>）は、Live 版で一度実行した結果を記録したものです。下書きには「【サンプル】」と表示します。サンプル版の中で新しく生成することはありません。</div>
+</div>
+
+<section><div class="wrap">
+  <div class="eyebrow">課題</div>
+  <h2>請求書の確認が、目で探す作業になっている。</h2>
+  <p class="lede">買掛金の担当は、届いた PDF を開いて請求元・金額・税率・登録番号・振込先を打ち込み、発注書と検収の記録を探して突き合わせます。単価の違い、二重請求、振込先の変更、適格請求書の記載漏れを目で探すので、月末に残業が集中します。契約の自動更新や解約予告の期限は、担当者の表計算にしか載っていません。読み取りと照合を Snowflake に任せると、人は根拠のついた例外だけを見て判断できます。</p>
+  <div class="terms"><b>用語：</b>適格請求書（インボイス）は、登録番号（T と 13 桁の数字）と、税率ごとの区分（10% と 8% の対象額・消費税額）を書いた請求書です。社員食堂の食材などの飲食料品は 8%（軽減税率）です。登録番号のない請求書は仕入税額控除の扱いが変わるため、確認が要ります。</div>
+  <div class="personas">
+    <div class="persona"><b>買掛金の担当</b><p>「請求書を開いて、発注書と検収を探すだけで 1 日が終わります。」</p></div>
+    <div class="persona"><b>経理課長</b><p>「支払を止めるべき請求書だけを、根拠つきで見たい。」</p></div>
+    <div class="persona"><b>購買・法務</b><p>「解約予告の期限に、過ぎてから気づくことがあります。」</p></div>
+  </div>
+  <div class="stats">
+    <div class="stat"><div class="v">30 <small>/ 37 枚</small></div><p>すべての照合が一致した請求書（照合OK 16・承認済 14）。人が確かめるのは残りの 7 枚です。</p></div>
+    <div class="stat"><div class="v">481 <small>/ 481</small></div><p>Live 版の <code>AI_EXTRACT</code> が読み取った値のうち、請求書に印字した値と一致したもの（37 枚 × 13 項目）。</p></div>
+    <div class="stat"><div class="v">¥1,124,750</div><p>支払保留にした 2 枚（二重請求・振込先の変更）の請求額。確かめるまで支払いません。</p></div>
+  </div>
+  <p class="note">数値はすべて、このページのサンプルデータ（Live 版で記録した結果）から計算したものです。</p>
+  <div class="roles">
+    <div class="role"><h3>人が担う（判断と確認）</h3><ul><li>指摘の中身を確かめ、承認・保留・差し戻しを決める</li><li>取引先に確認する（振込先の変更は、マスタに登録済みの番号へ電話）</li><li>契約を更新するか、解約を申し入れるかを決める</li></ul></div>
+    <div class="role"><h3>Snowflake が担う（読み取りと照合）</h3><ul><li><code>AI_CLASSIFY</code> で書類を仕分け、<code>AI_EXTRACT</code> で項目・明細の表・値の位置を読み取る</li><li><code>AP.RUN_CHECKS()</code>（Snowflake Scripting）で 11 種類の照合をし、仕訳案を SQL で作る</li><li><code>AI_COMPLETE</code> で、照合の結果だけをもとに確認の下書きを作る</li></ul></div>
+  </div>
+</div></section>
+
+<section id="walkthrough"><div class="wrap">
+  <div class="eyebrow">ウォークスルー</div>
+  <h2>書類が届いてから支払うまで、5 つの場面</h2>
+
+  <div class="stop">
+    <div class="txt">
+      <h3>受領一覧：届いた書類を、照合の結果で仕分ける</h3>
+      <p>受領した 39 通を、新しい順に並べます。<code>AI_CLASSIFY</code> が見積書と納品書を「対象外」に分け、請求書 37 通は照合の結果で「照合OK」「要確認」「支払保留」「検収待ち」「承認済」に分かれます。上の札で件数と金額を見て、タブで要対応の 7 通だけに絞れます。</p>
+      <div class="tags"><span>AI_CLASSIFY（ファイル入力はプレビュー）</span><span>ディレクトリテーブル</span><span>照合の状態</span></div>
+    </div>
+    <figure><div class="shot"><img src="images/inbox.jpg" loading="lazy" width="1440" height="900" alt="受領一覧。受領した書類 39 件（請求書 37・対象外 2）、照合OK 16 件・要確認 4 件・支払保留 2 件・検収待ち 1 件・承認済 14 件の札と、受領日時・種別・請求元・金額・照合の結果・状態の一覧"></div><figcaption><b>受領一覧。</b>「ブラウザで試す」で最初に開く画面です。行を押すと請求書の詳細を開きます。</figcaption></figure>
+  </div>
+
+  <div class="stop">
+    <div class="txt">
+      <h3>請求書：読み取った位置を、書類の上で確かめる</h3>
+      <p>左に請求書の画像、右に照合の結果と読み取った項目を並べます。項目を押すと、<code>AI_EXTRACT</code> が値を読み取った位置が書類の上で光ります（citation。プレビュー機能）。ほしかげ食材の 2 ページの請求書では、社員食堂の食材 3 品目が 10% で請求され、品目マスタの 8%（軽減税率）と違うことを、品目ごとに示します。</p>
+      <div class="tags"><span>AI_EXTRACT（表の読み取り）</span><span>citation（プレビュー）</span><span>3-way 照合</span></div>
+    </div>
+    <figure><div class="shot"><img src="images/invoice-tax.jpg" loading="lazy" width="1440" height="900" alt="請求書の画面。ほしかげ食材株式会社 HKG-1121-024（2 ページ・合計 ¥617,329・要確認）。明細の表に読み取りの枠、税率区分の指摘で精米・鶏もも肉・キャベツの 3 品目が品目マスタ 8% に対して請求 10%（影響額 ¥3,833）、ほかの 9 項目は一致"></div><figcaption><b>請求書（税率区分）。</b>「例外」→ 税率区分の「ほしかげ食材株式会社」を押します。</figcaption></figure>
+  </div>
+
+  <div class="stop">
+    <div class="txt">
+      <h3>例外：指摘を種類ごとにまとめ、次の対応を示す</h3>
+      <p>照合で指摘が出た 7 通を、振込先・二重請求・単価（契約）・単価（発注）・数量・登録番号・税率区分・検収の 8 種類に分けます。種類ごとに次の対応を書き、照合先と請求書の値を並べます。支払保留は 2 通・1,124,750 円、要確認は 4 通、検収待ちは 1 通です。</p>
+      <div class="tags"><span>Snowflake Scripting（AP.RUN_CHECKS）</span><span>二重請求</span><span>支払保留</span></div>
+    </div>
+    <figure><div class="shot"><img src="images/exceptions.jpg" loading="lazy" width="1440" height="900" alt="例外の画面。指摘のある請求書 7 件（指摘の種類 8）、支払保留 2 件 ¥1,124,750・要確認 4 件 ¥1,822,929・検収待ち 1 件 ¥265,320。振込先（穂波パーツ工業）、二重請求（しおさい印刷）、単価（契約）（かさね梱包資材）のカード"></div><figcaption><b>例外。</b>左のメニューの「例外」を押します。行を押すと、その請求書を開きます。</figcaption></figure>
+  </div>
+
+  <div class="stop">
+    <div class="txt">
+      <h3>請求書：振込先の変更は、支払を止めて電話で確かめる</h3>
+      <p>穂波パーツ工業の請求書は、備考に「振込先が変更になりました」とあり、口座が取引先マスタと違います。照合は支払保留にし、請求書に書かれた連絡先ではなく、取引先マスタに登録済みの連絡先へ電話で確かめるよう示します。「電話で確認するときのメモの下書き」を押すと、<code>AI_COMPLETE</code> が照合の結果だけをもとに、話す順のメモを作ります。</p>
+      <div class="tags"><span>AI_COMPLETE（claude-sonnet-4-5）</span><span>取引先マスタ</span><span>判断の記録（MERGE）</span></div>
+    </div>
+    <figure><div class="shot"><img src="images/invoice-bank.jpg" loading="lazy" width="1440" height="900" alt="請求書の画面。穂波パーツ工業株式会社 HP-11-0874（¥451,550・支払保留）。振込先の指摘でマスタのサンプル銀行 港町支店と、請求書のみほん信用金庫 駅前支店が並び、【サンプル】と付いた電話で確認するときのメモの下書き"></div><figcaption><b>請求書（振込先の変更）。</b>受領一覧で「穂波パーツ工業株式会社」（12/8 受領）→「電話で確認するときのメモの下書き」を押します。</figcaption></figure>
+  </div>
+
+  <div class="stop">
+    <div class="txt">
+      <h3>契約書：更新と解約予告の期限を、180 日のタイムラインで見る</h3>
+      <p>契約書 10 件から、契約期間・自動更新・解約予告・価格改定の条項を <code>AI_EXTRACT</code> で読み取り、次の更新日と解約予告の期限を SQL で計算します。みずかがみクラウドの利用契約は、解約予告の期限 2026年12月28日（月）まであと 18 日です。警備業務委託契約は予告期限の 11月30日を過ぎたため、2027年1月1日に自動で更新されます。</p>
+      <div class="tags"><span>AI_EXTRACT（条項）</span><span>期限の計算（SQL）</span><span>価格改定</span></div>
+    </div>
+    <figure><div class="shot"><img src="images/contracts.jpg" loading="lazy" width="1440" height="900" alt="契約書の画面。自動更新の契約 8 件、予告期限まで 60 日以内 3 件（1/31・1/31・12/28）、予告期限を過ぎた 1 件、価格改定の予定 1 件。これから 180 日のタイムラインに、解約予告の期限・自動更新・期間満了・価格改定の印"></div><figcaption><b>契約書。</b>左のメニューの「契約書」を押します。契約名を押すと、条項と読み取り位置を開きます。</figcaption></figure>
+  </div>
+
+  <h3 style="margin-top:56px">ほかの画面（全 7 画面）</h3>
+  <div class="more">
+    <figure><div class="shot"><img src="images/contract-detail.jpg" loading="lazy" width="1440" height="900" alt="契約の詳細。みずかがみクラウド株式会社のクラウドサービス利用契約書。現在の期間の満了 2027/2/28、解約予告の期限 2026/12/28（あと 18 日）、次の更新日 2027/3/1 と、読み取った条項・契約書の画像の読み取り位置"></div><figcaption><b>契約の詳細。</b>条項を押すと、契約書の上でその位置が光ります。料金表と今月の請求の単価も並べます。</figcaption></figure>
+    <figure><div class="shot"><img src="images/invoice-dup.jpg" loading="lazy" width="1440" height="900" alt="請求書の画面。しおさい印刷株式会社 SS-2611-0042（郵送スキャン・再送の印・¥673,200・支払保留）。二重請求の指摘（11/28 にメール添付で受領済みの D004）と、【サンプル】と付いた経理課長への報告メモの下書き"></div><figcaption><b>請求書（二重請求）。</b>同じ請求書番号・同じ金額の 2 通目を、別のファイル名でも見つけます。</figcaption></figure>
+    <figure><div class="shot"><img src="images/payments.jpg" loading="lazy" width="1440" height="900" alt="支払予定。請求の合計 1,314 万円、承認済 474 万円、照合OK（承認待ち）519 万円、確認が済むまで払わない 321 万円。12/25 と 1/10 の支払日ごとの積み上げ棒グラフと内訳"></div><figcaption><b>支払予定。</b>支払日ごとに、承認済・承認待ち・止めている金額を分けて見ます。</figcaption></figure>
+    <figure><div class="shot"><img src="images/vendors.jpg" loading="lazy" width="1440" height="900" alt="取引先。14 社、登録番号あり 13 社・なし 1 社、確認中の指摘がある 7 社、11 月分の請求 1,314 万円。取引先ごとの登録番号・振込先（下 4 桁）・支払条件・請求額・指摘"></div><figcaption><b>取引先。</b>照合の基準になるマスタです。口座番号は下 4 桁だけを表示します。</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="capabilities"><div class="wrap">
+  <div class="eyebrow">しくみ</div>
+  <h2>Live 版とサンプル版</h2>
+  <p class="lede"><b>Live 版</b>は、Snowflake の内部ステージに置いた PDF を Cortex AI Functions で読み取って表に保存し、Snowflake Scripting のプロシージャとビューで照合します。画面は Snowflake App Runtime（サーバーレス）で動く Next.js のアプリで、所有者の権限で問い合わせます。ここで公開している<b>サンプル版</b>は、同じ画面を静的ファイルに書き出し、API の応答を Live 版で一度記録した JSON からブラウザの中で返しています。</p>
+  <table class="caps">
+    <thead><tr><th>Snowflake の機能</th><th>Live 版での使い方</th><th>サンプル版での扱い</th></tr></thead>
+    <tbody>
+      <tr><td>内部ステージ・ディレクトリテーブル</td><td>請求書・契約書の PDF を <code>ENCRYPTION = (TYPE = 'SNOWFLAKE_SSE')</code> のステージに置き、<code>DIRECTORY</code> で一覧にする</td><td>書類の各ページを画像（WebP）にして同梱</td></tr>
+      <tr><td>Cortex AI Functions：<code>AI_CLASSIFY</code></td><td>受領した 39 通を、請求書・見積書・納品書・契約書・その他に仕分ける（ファイル入力はプレビュー）</td><td>Live 版で仕分けた結果を記録したもの</td></tr>
+      <tr><td>Cortex AI Functions：<code>AI_EXTRACT</code></td><td>請求書の 20 項目と明細の表、契約書の条項と料金表を JSON スキーマで読み取る。<code>citation =&gt; TRUE</code>（プレビュー）で値の位置、<code>scores =&gt; TRUE</code> でスコアも受け取る</td><td>Live 版で読み取った値・位置・スコアを記録したもの</td></tr>
+      <tr><td>Snowflake Scripting</td><td><code>AP.RUN_CHECKS()</code> が取引先・二重請求・振込先・登録番号・検収・数量・単価（発注・契約）・税率区分・税率ごとの合計・計算の 11 種類を照合し、<code>AP.CHECK_RESULTS</code> に書く。読み取り値を直すたびに照合し直す</td><td>記録した照合の結果。直した値は表示だけ変わり、照合はやり直さない</td></tr>
+      <tr><td>ビュー（SQL）</td><td>書類の状態、明細と発注・検収・契約の突き合わせ、仕訳案、契約の次の更新日と解約予告の期限</td><td>ビューの結果を記録した JSON</td></tr>
+      <tr><td>Cortex AI Functions：<code>AI_COMPLETE</code></td><td>指摘ごとに、取引先への確認メール（振込先は電話のメモ）と課長への報告メモの下書きを作る（claude-sonnet-4-5。プロンプトはバインド変数）</td><td>Live 版で一度作った 16 件の下書きに「【サンプル】」を付けて返す</td></tr>
+      <tr><td>テーブルへの書き込み</td><td>承認・保留・差し戻しを <code>AP.DECISIONS</code> に MERGE、読み取り値の修正を <code>AP.CORRECTIONS</code> に INSERT（どちらもバインド変数）</td><td>ブラウザのメモリ上の状態。再読み込みで初期状態に戻る</td></tr>
+      <tr><td>Snowflake App Runtime</td><td><code>app.yml</code>（サーバーレス、Node）で Next.js のアプリを配る</td><td>GitHub Pages の静的ファイル。API はブラウザ内で答える</td></tr>
+    </tbody>
+  </table>
+  <p class="note">デモの基準日は 2026年12月10日（木）に固定しています。11月納品分の請求書を 11月25日〜12月10日に受け取った、という設定です。関数の詳細は <a href="https://docs.snowflake.com/ja/sql-reference/functions/ai_extract">AI_EXTRACT</a>・<a href="https://docs.snowflake.com/ja/user-guide/snowflake-cortex/document-extraction">AI_EXTRACT で書類から情報を取り出す</a>・<a href="https://docs.snowflake.com/ja/sql-reference/functions/ai_classify">AI_CLASSIFY</a>・<a href="https://docs.snowflake.com/ja/sql-reference/functions/ai_complete">AI_COMPLETE</a>・<a href="https://docs.snowflake.com/ja/user-guide/data-load-dirtables">ディレクトリテーブル</a>・<a href="https://docs.snowflake.com/ja/sql-reference/sql/create-stage">CREATE STAGE（暗号化）</a>・<a href="https://docs.snowflake.com/ja/developer-guide/snowflake-scripting/index">Snowflake Scripting</a>、App Runtime は <a href="https://zenn.dev/snowflakejp/articles/9e5b8fa393ccd8">Snowflake App Runtime 入門</a>を参照してください。</p>
+</div></section>
+
+<section id="start"><div class="wrap">
+  <div class="eyebrow">はじめかた</div>
+  <h2>まずブラウザで、次に手元で</h2>
+  <div class="steps">
+    <div class="step">
+      <h3>1 · アカウント不要</h3>
+      <p><a href="try/">ホストされたサンプル版</a>を開くか、同じものを手元で動かします（Node.js 22 以上）。</p>
+      <pre>git clone https://github.com/sfc-gh-hwatari/sfguide-invoice-check
+cd sfguide-invoice-check/invoice-check
+npm ci &amp;&amp; npm run dev:sample</pre>
+    </div>
+    <div class="step">
+      <h3>2 · Live 版を動かす</h3>
+      <p>Snowflake のアカウントで、<a href="https://github.com/sfc-gh-hwatari/sfguide-invoice-check#live-版snowflake-上で動かす">README の手順</a>どおりに <code>sql/00</code>〜<code>06</code> を順に流し、アプリを App Runtime にデプロイします。</p>
+      <ul><li>ロール <code>INVOICE_CHECK_APP_ROLE</code>（アプリの所有者・実行）と <code>INVOICE_CHECK_VIEWER</code>（開く人）を作ります</li><li>citation は<a href="https://docs.snowflake.com/ja/user-guide/snowflake-cortex/cross-region-inference">クロスリージョン推論</a>の有効化が必要です</li><li>AI の処理・ウェアハウス・アプリに課金されます。アプリは撤去するまで課金が続くので、使い終わったら <code>sql/cleanup.sql</code> で撤去します</li></ul>
+    </div>
+    <div class="step">
+      <h3>3 · CoCo で自分のデータに合わせる</h3>
+      <div class="prompt">「自社の取引先マスタ・発注・検収のテーブルを、<code>AP.VENDORS</code>・<code>AP.PO_LINES</code>・<code>AP.RECEIPTS</code> の形に合わせるビューを作って」</div>
+      <div class="prompt">「自社の請求書のレイアウトに合わせて <code>sql/04_extract.sql</code> の項目と説明を直し、印字した値と突き合わせて読み取りを確かめて」</div>
+      <div class="prompt">「支払期限と取引先マスタの支払条件の食い違いを、<code>AP.RUN_CHECKS</code> に照合として足して、例外の画面にも出して」</div>
+    </div>
+  </div>
+  <div class="credit">
+    <div><b>作成：Hiroki Watari（Snowflake）。</b>データモデル・照合のルール・画面・合成データは、このパックのために作ったものです（ライセンス：Apache 2.0）。2026年12月に、SE のデモ用アカウント（AWS 東京）で、セットアップから読み取り・照合・画面の操作、App Runtime へのデプロイ、撤去までを確かめました。</div>
+  </div>
+  <p style="margin-top:22px"><a href="https://github.com/sfc-gh-hwatari/sfguide-invoice-check#readme">構成・サンプル版のしくみ・開発手順は README へ →</a></p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  作成：Hiroki Watari（Snowflake）· 最終確認：2026年12月 · <a href="https://github.com/sfc-gh-hwatari/sfguide-invoice-check/blob/main/LICENSE">Apache 2.0</a><br>
+  これは説明用の例で、現状のまま提供します。Snowflake の公式製品ではなく、Snowflake サポートの対象外です。データはすべて架空です。実際の請求書で使う前に、取引先マスタと口座情報を見られる人（ロールとマスキングポリシー）、書類の保存期間、AI の読み取りを人が確かめてから承認する手順を、自社の決まりに合わせて設計してください。登録番号が有効かどうかは、国税庁の公表サイトなどで別に確かめる必要があります。
+</div></footer>
+</body>
+</html>

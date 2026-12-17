@@ -1,0 +1,3652 @@
+{
+ "seed": 20261210,
+ "asOf": "2026-12-10",
+ "buyer": {
+  "name": "サンプル工業株式会社",
+  "dept": "経理部 買掛金担当"
+ },
+ "vendors": [
+  {
+   "id": "V01",
+   "name": "みなと路便株式会社",
+   "holder": "ミナトロビン（カ",
+   "industry": "物流",
+   "account": "荷造運賃",
+   "payRun": "2026-12-25",
+   "layout": "A",
+   "reg": "T9977123356188",
+   "bank": "サンプル銀行",
+   "branch": "本店営業部",
+   "type": "普通",
+   "accountNo": "7156731",
+   "terms": "月末締め翌月25日払い",
+   "email": "minato@example.com"
+  },
+  {
+   "id": "V02",
+   "name": "かさね梱包資材株式会社",
+   "holder": "カサネコンポウシザイ（カ",
+   "industry": "梱包資材",
+   "account": "消耗品費",
+   "payRun": "2026-12-25",
+   "layout": "B",
+   "reg": "T9950452635018",
+   "bank": "サンプル銀行",
+   "branch": "中央支店",
+   "type": "普通",
+   "accountNo": "5627648",
+   "terms": "月末締め翌月25日払い",
+   "email": "kasane@example.com"
+  },
+  {
+   "id": "V03",
+   "name": "穂波パーツ工業株式会社",
+   "holder": "ホナミパーツコウギョウ（カ",
+   "industry": "部品",
+   "account": "仕入高",
+   "payRun": "2027-01-10",
+   "layout": "C",
+   "reg": "T9966319589075",
+   "bank": "サンプル銀行",
+   "branch": "港町支店",
+   "type": "普通",
+   "accountNo": "9218890",
+   "terms": "月末締め翌々月10日払い",
+   "email": "honami@example.com"
+  },
+  {
+   "id": "V04",
+   "name": "ゆうなぎ電材株式会社",
+   "holder": "ユウナギデンザイ（カ",
+   "industry": "電材",
+   "account": "消耗品費",
+   "payRun": "2027-01-10",
+   "layout": "A",
+   "reg": "T9957538200678",
+   "bank": "みほん信用金庫",
+   "branch": "本店",
+   "type": "当座",
+   "accountNo": "1794531",
+   "terms": "月末締め翌々月10日払い",
+   "email": "yunagi@example.com"
+  },
+  {
+   "id": "V05",
+   "name": "すずかぜ清掃サービス株式会社",
+   "holder": "スズカゼセイソウサービス（カ",
+   "industry": "清掃",
+   "account": "外注費",
+   "payRun": "2026-12-25",
+   "layout": "E",
+   "reg": "T9902263124602",
+   "bank": "みほん信用金庫",
+   "branch": "中央支店",
+   "type": "普通",
+   "accountNo": "4206802",
+   "terms": "月末締め翌月25日払い",
+   "email": "suzukaze@example.com"
+  },
+  {
+   "id": "V06",
+   "name": "ルリボシ・システムサポート株式会社",
+   "holder": "ルリボシシステムサポート（カ",
+   "industry": "IT 保守",
+   "account": "支払手数料",
+   "payRun": "2027-01-10",
+   "layout": "B",
+   "reg": "T9973222713857",
+   "bank": "みほん信用金庫",
+   "branch": "駅前支店",
+   "type": "普通",
+   "accountNo": "7347191",
+   "terms": "月末締め翌々月10日払い",
+   "email": "ruriboshi@example.com"
+  },
+  {
+   "id": "V07",
+   "name": "みずかがみクラウド株式会社",
+   "holder": "ミズカガミクラウド（カ",
+   "industry": "SaaS",
+   "account": "通信費",
+   "payRun": "2026-12-25",
+   "layout": "E",
+   "reg": "T9949044015106",
+   "bank": "サンプル銀行",
+   "branch": "本店営業部",
+   "type": "普通",
+   "accountNo": "5928300",
+   "terms": "月末締め翌月25日払い",
+   "email": "mizukagami@example.com"
+  },
+  {
+   "id": "V08",
+   "name": "ささぶねスタッフ株式会社",
+   "holder": "ササブネスタッフ（カ",
+   "industry": "人材派遣",
+   "account": "外注費",
+   "payRun": "2027-01-10",
+   "layout": "C",
+   "reg": "T9928496292253",
+   "bank": "サンプル銀行",
+   "branch": "中央支店",
+   "type": "普通",
+   "accountNo": "6853705",
+   "terms": "月末締め翌々月10日払い",
+   "email": "sasabune@example.com"
+  },
+  {
+   "id": "V09",
+   "name": "ほしかげ食材株式会社",
+   "holder": "ホシカゲショクザイ（カ",
+   "industry": "食品（社員食堂）",
+   "account": "福利厚生費",
+   "payRun": "2026-12-25",
+   "layout": "D",
+   "reg": "T9932248006856",
+   "bank": "サンプル銀行",
+   "branch": "港町支店",
+   "type": "当座",
+   "accountNo": "5536578",
+   "terms": "月末締め翌月25日払い",
+   "email": "hoshikage@example.com"
+  },
+  {
+   "id": "V10",
+   "name": "しおさい印刷株式会社",
+   "holder": "シオサイインサツ（カ",
+   "industry": "印刷",
+   "account": "広告宣伝費",
+   "payRun": "2026-12-25",
+   "layout": "A",
+   "reg": "T9956683954242",
+   "bank": "みほん信用金庫",
+   "branch": "本店",
+   "type": "普通",
+   "accountNo": "0304875",
+   "terms": "月末締め翌月25日払い",
+   "email": "shiosai@example.com"
+  },
+  {
+   "id": "V11",
+   "name": "かがり火警備保障株式会社",
+   "holder": "カガリビケイビホショウ（カ",
+   "industry": "警備",
+   "account": "外注費",
+   "payRun": "2026-12-25",
+   "layout": "E",
+   "reg": "T9974550232425",
+   "bank": "みほん信用金庫",
+   "branch": "中央支店",
+   "type": "普通",
+   "accountNo": "3757731",
+   "terms": "月末締め翌月25日払い",
+   "email": "kagaribi@example.com"
+  },
+  {
+   "id": "V12",
+   "name": "アトリエ・ほしくず",
+   "holder": "アトリエホシクズ　モリカワ　トオル",
+   "industry": "デザイン（個人事業）",
+   "account": "広告宣伝費",
+   "payRun": "2026-12-25",
+   "layout": "B",
+   "reg": "",
+   "bank": "みほん信用金庫",
+   "branch": "駅前支店",
+   "type": "普通",
+   "accountNo": "3735659",
+   "terms": "月末締め翌月25日払い",
+   "email": "hoshikuzu@example.com"
+  },
+  {
+   "id": "V13",
+   "name": "ひなげし機器リース株式会社",
+   "holder": "ヒナゲシキキリース（カ",
+   "industry": "リース",
+   "account": "賃借料",
+   "payRun": "2026-12-25",
+   "layout": "E",
+   "reg": "T9934104671674",
+   "bank": "サンプル銀行",
+   "branch": "本店営業部",
+   "type": "普通",
+   "accountNo": "3013079",
+   "terms": "月末締め翌月25日払い",
+   "email": "hinageshi@example.com"
+  },
+  {
+   "id": "V14",
+   "name": "野分機工株式会社",
+   "holder": "ノワキキコウ（カ",
+   "industry": "機械部品",
+   "account": "仕入高",
+   "payRun": "2027-01-10",
+   "layout": "C",
+   "reg": "T9963218520240",
+   "bank": "サンプル銀行",
+   "branch": "中央支店",
+   "type": "当座",
+   "accountNo": "4261260",
+   "terms": "月末締め翌々月10日払い",
+   "email": "nowaki@example.com"
+  }
+ ],
+ "items": [
+  {
+   "code": "MR-2T",
+   "vendorId": "V01",
+   "name": "2t車 配送（市内）",
+   "unit": "便",
+   "price": 18000,
+   "rate": 10,
+   "account": "荷造運賃"
+  },
+  {
+   "code": "MR-4T",
+   "vendorId": "V01",
+   "name": "4t車 配送（県内）",
+   "unit": "便",
+   "price": 26000,
+   "rate": 10,
+   "account": "荷造運賃"
+  },
+  {
+   "code": "MR-CH",
+   "vendorId": "V01",
+   "name": "チャーター便（10t）",
+   "unit": "便",
+   "price": 68000,
+   "rate": 10,
+   "account": "荷造運賃"
+  },
+  {
+   "code": "PK-A3",
+   "vendorId": "V02",
+   "name": "段ボール箱 A-3（10枚束）",
+   "unit": "束",
+   "price": 1200,
+   "rate": 10,
+   "account": "消耗品費"
+  },
+  {
+   "code": "PK-B2",
+   "vendorId": "V02",
+   "name": "段ボール箱 B-2（10枚束）",
+   "unit": "束",
+   "price": 980,
+   "rate": 10,
+   "account": "消耗品費"
+  },
+  {
+   "code": "PK-SF",
+   "vendorId": "V02",
+   "name": "ストレッチフィルム 500mm",
+   "unit": "巻",
+   "price": 2400,
+   "rate": 10,
+   "account": "消耗品費"
+  },
+  {
+   "code": "PK-AC",
+   "vendorId": "V02",
+   "name": "エアキャップ 1200mm×42m",
+   "unit": "巻",
+   "price": 3600,
+   "rate": 10,
+   "account": "消耗品費"
+  },
+  {
+   "code": "PK-KT",
+   "vendorId": "V02",
+   "name": "クラフトテープ 50mm",
+   "unit": "巻",
+   "price": 260,
+   "rate": 10,
+   "account": "消耗品費"
+  },
+  {
+   "code": "PK-PL",
+   "vendorId": "V02",
+   "name": "木製パレット 1100×1100",
+   "unit": "枚",
+   "price": 2900,
+   "rate": 10,
+   "account": "消耗品費"
+  },
+  {
+   "code": "HN-BRG",
+   "vendorId": "V03",
+   "name": "ベアリング 6204ZZ",
+   "unit": "個",
+   "price": 420,
+   "rate": 10,
+   "account": "仕入高"
+  },
+  {
+   "code": "HN-SHF",
+   "vendorId": "V03",
+   "name": "シャフト φ20×300",
+   "unit": "本",
+   "price": 2850,
+   "rate": 10,
+   "account": "仕入高"
+  },
+  {
+   "code": "HN-GER",
+   "vendorId": "V03",
+   "name": "平歯車 M2 Z40",
+   "unit": "個",
+   "price": 3600,
+   "rate": 10,
+   "account": "仕入高"
+  },
+  {
+   "code": "HN-BLT",
+   "vendorId": "V03",
+   "name": "六角ボルト M10×40（100本入）",
+   "unit": "箱",
+   "price": 1980,
+   "rate": 10,
+   "account": "仕入高"
+  },
+  {
+   "code": "HN-CPL",
+   "vendorId": "V03",
+   "name": "カップリング CJ-25",
+   "unit": "個",
+   "price": 4200,
+   "rate": 10,
+   "account": "仕入高"
+  },
+  {
+   "code": "HN-SEA",
+   "vendorId": "V03",
+   "name": "オイルシール 25×40×7",
+   "unit": "個",
+   "price": 310,
+   "rate": 10,
+   "account": "仕入高"
+  },
+  {
+   "code": "YN-CBL",
+   "vendorId": "V04",
+   "name": "VCTケーブル 2sq×4C（100m）",
+   "unit": "巻",
+   "price": 18600,
+   "rate": 10,
+   "account": "消耗品費"
+  },
+  {
+   "code": "YN-BRK",
+   "vendorId": "V04",
+   "name": "配線用遮断器 2P 20A",
+   "unit": "個",
+   "price": 2300,
+   "rate": 10,
+   "account": "消耗品費"
+  },
+  {
+   "code": "YN-TRM",
+   "vendorId": "V04",
+   "name": "圧着端子 R2-4（100個入）",
+   "unit": "袋",
+   "price": 650,
+   "rate": 10,
+   "account": "消耗品費"
+  },
+  {
+   "code": "YN-LED",
+   "vendorId": "V04",
+   "name": "LED投光器 50W",
+   "unit": "台",
+   "price": 12800,
+   "rate": 10,
+   "account": "消耗品費"
+  },
+  {
+   "code": "YN-DCT",
+   "vendorId": "V04",
+   "name": "配線ダクト 40×60（2m）",
+   "unit": "本",
+   "price": 1150,
+   "rate": 10,
+   "account": "消耗品費"
+  },
+  {
+   "code": "YN-SW",
+   "vendorId": "V04",
+   "name": "押しボタンスイッチ φ22",
+   "unit": "個",
+   "price": 1480,
+   "rate": 10,
+   "account": "消耗品費"
+  },
+  {
+   "code": "SZ-MON",
+   "vendorId": "V05",
+   "name": "定期清掃（本社・工場事務棟）11月分",
+   "unit": "月",
+   "price": 180000,
+   "rate": 10,
+   "account": "外注費"
+  },
+  {
+   "code": "SZ-WIN",
+   "vendorId": "V05",
+   "name": "窓ガラス清掃（本社 1〜3階）",
+   "unit": "回",
+   "price": 64000,
+   "rate": 10,
+   "account": "外注費"
+  },
+  {
+   "code": "RS-MON",
+   "vendorId": "V06",
+   "name": "システム保守（月額）11月分",
+   "unit": "月",
+   "price": 250000,
+   "rate": 10,
+   "account": "支払手数料"
+  },
+  {
+   "code": "RS-ADD",
+   "vendorId": "V06",
+   "name": "ネットワーク機器 入替作業",
+   "unit": "式",
+   "price": 180000,
+   "rate": 10,
+   "account": "支払手数料"
+  },
+  {
+   "code": "MZ-ID",
+   "vendorId": "V07",
+   "name": "クラウド勤怠 利用料 11月分",
+   "unit": "ID",
+   "price": 3000,
+   "rate": 10,
+   "account": "通信費"
+  },
+  {
+   "code": "MZ-OPT",
+   "vendorId": "V07",
+   "name": "電子申請オプション 11月分",
+   "unit": "月",
+   "price": 20000,
+   "rate": 10,
+   "account": "通信費"
+  },
+  {
+   "code": "SB-RCP",
+   "vendorId": "V08",
+   "name": "派遣料（受付）11月分",
+   "unit": "時間",
+   "price": 2800,
+   "rate": 10,
+   "account": "外注費"
+  },
+  {
+   "code": "SB-ACC",
+   "vendorId": "V08",
+   "name": "派遣料（経理事務）11月分",
+   "unit": "時間",
+   "price": 3100,
+   "rate": 10,
+   "account": "外注費"
+  },
+  {
+   "code": "SB-OT",
+   "vendorId": "V08",
+   "name": "時間外（経理事務）11月分",
+   "unit": "時間",
+   "price": 3875,
+   "rate": 10,
+   "account": "外注費"
+  },
+  {
+   "code": "HK-RICE",
+   "vendorId": "V09",
+   "name": "精米 国産（10kg）",
+   "unit": "袋",
+   "price": 5200,
+   "rate": 8,
+   "account": "福利厚生費"
+  },
+  {
+   "code": "HK-CHK",
+   "vendorId": "V09",
+   "name": "鶏もも肉（2kg）",
+   "unit": "パック",
+   "price": 2380,
+   "rate": 8,
+   "account": "福利厚生費"
+  },
+  {
+   "code": "HK-PRK",
+   "vendorId": "V09",
+   "name": "豚ロース切り落とし（2kg）",
+   "unit": "パック",
+   "price": 2960,
+   "rate": 8,
+   "account": "福利厚生費"
+  },
+  {
+   "code": "HK-SAL",
+   "vendorId": "V09",
+   "name": "塩鮭 切身（20切）",
+   "unit": "ケース",
+   "price": 3400,
+   "rate": 8,
+   "account": "福利厚生費"
+  },
+  {
+   "code": "HK-EGG",
+   "vendorId": "V09",
+   "name": "鶏卵 L（10kg）",
+   "unit": "ケース",
+   "price": 3900,
+   "rate": 8,
+   "account": "福利厚生費"
+  },
+  {
+   "code": "HK-CAB",
+   "vendorId": "V09",
+   "name": "キャベツ（10玉）",
+   "unit": "ケース",
+   "price": 2100,
+   "rate": 8,
+   "account": "福利厚生費"
+  },
+  {
+   "code": "HK-ONI",
+   "vendorId": "V09",
+   "name": "玉ねぎ（20kg）",
+   "unit": "箱",
+   "price": 2600,
+   "rate": 8,
+   "account": "福利厚生費"
+  },
+  {
+   "code": "HK-CAR",
+   "vendorId": "V09",
+   "name": "にんじん（10kg）",
+   "unit": "箱",
+   "price": 1980,
+   "rate": 8,
+   "account": "福利厚生費"
+  },
+  {
+   "code": "HK-POT",
+   "vendorId": "V09",
+   "name": "じゃがいも（10kg）",
+   "unit": "箱",
+   "price": 2200,
+   "rate": 8,
+   "account": "福利厚生費"
+  },
+  {
+   "code": "HK-TOF",
+   "vendorId": "V09",
+   "name": "豆腐 業務用（20丁）",
+   "unit": "ケース",
+   "price": 1600,
+   "rate": 8,
+   "account": "福利厚生費"
+  },
+  {
+   "code": "HK-MIS",
+   "vendorId": "V09",
+   "name": "味噌（4kg）",
+   "unit": "個",
+   "price": 2450,
+   "rate": 8,
+   "account": "福利厚生費"
+  },
+  {
+   "code": "HK-SOY",
+   "vendorId": "V09",
+   "name": "しょうゆ（18L）",
+   "unit": "缶",
+   "price": 4800,
+   "rate": 8,
+   "account": "福利厚生費"
+  },
+  {
+   "code": "HK-OIL",
+   "vendorId": "V09",
+   "name": "食用油（16.5kg）",
+   "unit": "缶",
+   "price": 6900,
+   "rate": 8,
+   "account": "福利厚生費"
+  },
+  {
+   "code": "HK-MLK",
+   "vendorId": "V09",
+   "name": "牛乳（1L×12）",
+   "unit": "ケース",
+   "price": 2640,
+   "rate": 8,
+   "account": "福利厚生費"
+  },
+  {
+   "code": "HK-NOD",
+   "vendorId": "V09",
+   "name": "冷凍うどん（200g×40）",
+   "unit": "ケース",
+   "price": 3200,
+   "rate": 8,
+   "account": "福利厚生費"
+  },
+  {
+   "code": "HK-CUR",
+   "vendorId": "V09",
+   "name": "カレールウ（1kg）",
+   "unit": "袋",
+   "price": 1350,
+   "rate": 8,
+   "account": "福利厚生費"
+  },
+  {
+   "code": "HK-TEA",
+   "vendorId": "V09",
+   "name": "麦茶ティーバッグ（50袋）",
+   "unit": "袋",
+   "price": 980,
+   "rate": 8,
+   "account": "福利厚生費"
+  },
+  {
+   "code": "HK-NOR",
+   "vendorId": "V09",
+   "name": "焼のり（100枚）",
+   "unit": "袋",
+   "price": 1850,
+   "rate": 8,
+   "account": "福利厚生費"
+  },
+  {
+   "code": "HK-SPN",
+   "vendorId": "V09",
+   "name": "冷凍ほうれん草（1kg×10）",
+   "unit": "ケース",
+   "price": 3800,
+   "rate": 8,
+   "account": "福利厚生費"
+  },
+  {
+   "code": "HK-BAN",
+   "vendorId": "V09",
+   "name": "バナナ（13kg）",
+   "unit": "箱",
+   "price": 3300,
+   "rate": 8,
+   "account": "福利厚生費"
+  },
+  {
+   "code": "HK-YOG",
+   "vendorId": "V09",
+   "name": "ヨーグルト（70g×48）",
+   "unit": "ケース",
+   "price": 2880,
+   "rate": 8,
+   "account": "福利厚生費"
+  },
+  {
+   "code": "HK-DET",
+   "vendorId": "V09",
+   "name": "食器用洗剤（18L）",
+   "unit": "缶",
+   "price": 4600,
+   "rate": 10,
+   "account": "福利厚生費"
+  },
+  {
+   "code": "HK-WRP",
+   "vendorId": "V09",
+   "name": "業務用ラップ 30cm",
+   "unit": "本",
+   "price": 1280,
+   "rate": 10,
+   "account": "福利厚生費"
+  },
+  {
+   "code": "HK-GLV",
+   "vendorId": "V09",
+   "name": "使い捨て手袋（100枚）",
+   "unit": "箱",
+   "price": 680,
+   "rate": 10,
+   "account": "福利厚生費"
+  },
+  {
+   "code": "HK-PPR",
+   "vendorId": "V09",
+   "name": "ペーパータオル（200枚×40）",
+   "unit": "ケース",
+   "price": 3600,
+   "rate": 10,
+   "account": "福利厚生費"
+  },
+  {
+   "code": "SS-CAT",
+   "vendorId": "V10",
+   "name": "製品カタログ A4 16P",
+   "unit": "部",
+   "price": 180,
+   "rate": 10,
+   "account": "広告宣伝費"
+  },
+  {
+   "code": "SS-FLY",
+   "vendorId": "V10",
+   "name": "展示会チラシ A4 両面",
+   "unit": "枚",
+   "price": 9,
+   "rate": 10,
+   "account": "広告宣伝費"
+  },
+  {
+   "code": "SS-BIZ",
+   "vendorId": "V10",
+   "name": "名刺（100枚）",
+   "unit": "箱",
+   "price": 1100,
+   "rate": 10,
+   "account": "広告宣伝費"
+  },
+  {
+   "code": "SS-ENV",
+   "vendorId": "V10",
+   "name": "社名入り封筒 長3",
+   "unit": "枚",
+   "price": 18,
+   "rate": 10,
+   "account": "広告宣伝費"
+  },
+  {
+   "code": "KG-MON",
+   "vendorId": "V11",
+   "name": "常駐警備（月額）11月分",
+   "unit": "月",
+   "price": 420000,
+   "rate": 10,
+   "account": "外注費"
+  },
+  {
+   "code": "KG-EVT",
+   "vendorId": "V11",
+   "name": "臨時警備（工場見学会 11/14）",
+   "unit": "人時",
+   "price": 3200,
+   "rate": 10,
+   "account": "外注費"
+  },
+  {
+   "code": "DS-BRO",
+   "vendorId": "V12",
+   "name": "会社案内パンフレット デザイン一式",
+   "unit": "式",
+   "price": 150000,
+   "rate": 10,
+   "account": "広告宣伝費"
+  },
+  {
+   "code": "DS-ILL",
+   "vendorId": "V12",
+   "name": "製品イラスト",
+   "unit": "点",
+   "price": 12000,
+   "rate": 10,
+   "account": "広告宣伝費"
+  },
+  {
+   "code": "HN-MFP",
+   "vendorId": "V13",
+   "name": "複合機 リース料 11月分",
+   "unit": "台",
+   "price": 38500,
+   "rate": 10,
+   "account": "賃借料"
+  },
+  {
+   "code": "NW-MTR",
+   "vendorId": "V14",
+   "name": "ギアードモーター 0.4kW",
+   "unit": "台",
+   "price": 38000,
+   "rate": 10,
+   "account": "仕入高"
+  },
+  {
+   "code": "NW-CYL",
+   "vendorId": "V14",
+   "name": "エアシリンダー φ32×100",
+   "unit": "本",
+   "price": 6800,
+   "rate": 10,
+   "account": "仕入高"
+  },
+  {
+   "code": "NW-VLV",
+   "vendorId": "V14",
+   "name": "電磁弁 5ポート",
+   "unit": "個",
+   "price": 5400,
+   "rate": 10,
+   "account": "仕入高"
+  },
+  {
+   "code": "NW-SNS",
+   "vendorId": "V14",
+   "name": "近接センサー M12",
+   "unit": "個",
+   "price": 3100,
+   "rate": 10,
+   "account": "仕入高"
+  },
+  {
+   "code": "NW-FTG",
+   "vendorId": "V14",
+   "name": "ワンタッチ継手 φ8（10個入）",
+   "unit": "袋",
+   "price": 1450,
+   "rate": 10,
+   "account": "仕入高"
+  }
+ ],
+ "contracts": [
+  {
+   "id": "C01",
+   "vendorId": "V01",
+   "title": "運送業務委託契約書",
+   "dept": "物流部",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "auto": true,
+   "renewal": "1年",
+   "notice": 2,
+   "pay": "月末締め翌月25日払い",
+   "prices": [
+    [
+     "MR-2T"
+    ],
+    [
+     "MR-4T"
+    ],
+    [
+     "MR-CH"
+    ]
+   ],
+   "revision": "燃料価格が著しく変動したときは、甲乙協議のうえ運賃を改定することができる。",
+   "cap": null
+  },
+  {
+   "id": "C02",
+   "vendorId": "V02",
+   "title": "取引基本契約書（梱包資材）",
+   "dept": "購買部",
+   "start": "2024-10-01",
+   "end": "2025-09-30",
+   "auto": true,
+   "renewal": "1年",
+   "notice": 1,
+   "pay": "月末締め翌月25日払い",
+   "prices": [
+    [
+     "PK-A3"
+    ],
+    [
+     "PK-B2"
+    ],
+    [
+     "PK-SF"
+    ],
+    [
+     "PK-AC"
+    ],
+    [
+     "PK-KT"
+    ],
+    [
+     "PK-PL"
+    ]
+   ],
+   "revision": "乙が別紙の単価を改定するときは、改定日の60日前までに書面で甲に申し入れ、甲乙協議のうえ合意した単価を適用する。合意するまでは、従前の単価を適用する。",
+   "cap": null
+  },
+  {
+   "id": "C03",
+   "vendorId": "V05",
+   "title": "清掃業務委託契約書",
+   "dept": "総務部",
+   "start": "2025-12-01",
+   "end": "2026-11-30",
+   "auto": true,
+   "renewal": "1年",
+   "notice": 1,
+   "pay": "月末締め翌月25日払い",
+   "prices": [
+    [
+     "SZ-MON",
+     "定期清掃（本社・工場事務棟）",
+     "月"
+    ],
+    [
+     "SZ-WIN"
+    ]
+   ],
+   "revision": null,
+   "cap": null
+  },
+  {
+   "id": "C04",
+   "vendorId": "V06",
+   "title": "システム保守契約書",
+   "dept": "情報システム部",
+   "start": "2024-04-01",
+   "end": "2025-03-31",
+   "auto": true,
+   "renewal": "1年",
+   "notice": 2,
+   "pay": "月末締め翌々月10日払い",
+   "prices": [
+    [
+     "RS-MON",
+     "システム保守（月額）",
+     "月"
+    ]
+   ],
+   "revision": "2027年4月1日以降の保守料は、第5条の月額を5％引き上げた額（月額262,500円、税抜）とする。",
+   "cap": "時間外の障害対応は月10時間を上限とし、超える分は別途協議とする。"
+  },
+  {
+   "id": "C05",
+   "vendorId": "V07",
+   "title": "クラウドサービス利用契約書",
+   "dept": "人事部",
+   "start": "2025-03-01",
+   "end": "2026-02-28",
+   "auto": true,
+   "renewal": "1年",
+   "notice": 2,
+   "pay": "月末締め翌月25日払い",
+   "prices": [
+    [
+     "MZ-ID",
+     "クラウド勤怠 利用料",
+     "ID"
+    ],
+    [
+     "MZ-OPT",
+     "電子申請オプション",
+     "月"
+    ]
+   ],
+   "revision": null,
+   "cap": "契約期間中の利用ID数は150IDを上限とし、年間の利用料（税抜）は5,640,000円を上限とする。"
+  },
+  {
+   "id": "C06",
+   "vendorId": "V08",
+   "title": "労働者派遣個別契約書",
+   "dept": "総務部",
+   "start": "2026-10-01",
+   "end": "2026-12-31",
+   "auto": false,
+   "renewal": null,
+   "notice": 1,
+   "pay": "月末締め翌々月10日払い",
+   "prices": [
+    [
+     "SB-RCP",
+     "派遣料（受付）",
+     "時間"
+    ],
+    [
+     "SB-ACC",
+     "派遣料（経理事務）",
+     "時間"
+    ],
+    [
+     "SB-OT",
+     "時間外（経理事務）",
+     "時間"
+    ]
+   ],
+   "revision": null,
+   "cap": "派遣料の月額（税抜）は1,000,000円を上限とし、超える見込みのときは乙は事前に甲に通知する。"
+  },
+  {
+   "id": "C07",
+   "vendorId": "V11",
+   "title": "警備業務委託契約書",
+   "dept": "総務部",
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "auto": true,
+   "renewal": "1年",
+   "notice": 1,
+   "pay": "月末締め翌月25日払い",
+   "prices": [
+    [
+     "KG-MON",
+     "常駐警備（月額）",
+     "月"
+    ],
+    [
+     "KG-EVT",
+     "臨時警備",
+     "人時"
+    ]
+   ],
+   "revision": null,
+   "cap": null
+  },
+  {
+   "id": "C08",
+   "vendorId": "V13",
+   "title": "物品賃貸借契約書（複合機）",
+   "dept": "総務部",
+   "start": "2023-07-01",
+   "end": "2028-06-30",
+   "auto": false,
+   "renewal": null,
+   "notice": null,
+   "pay": "月末締め翌月25日払い",
+   "prices": [
+    [
+     "HN-MFP",
+     "複合機 リース料",
+     "台"
+    ]
+   ],
+   "revision": null,
+   "cap": "本契約は中途解約できない。"
+  },
+  {
+   "id": "C09",
+   "vendorId": "V09",
+   "title": "食材供給契約書（社員食堂）",
+   "dept": "総務部",
+   "start": "2025-04-01",
+   "end": "2026-03-31",
+   "auto": true,
+   "renewal": "1年",
+   "notice": 1,
+   "pay": "月末締め翌月25日払い",
+   "prices": [],
+   "revision": "単価は毎月の見積書により定め、発注書に記載した単価を適用する。",
+   "cap": null
+  },
+  {
+   "id": "C10",
+   "vendorId": "V03",
+   "title": "取引基本契約書（部品）",
+   "dept": "購買部",
+   "start": "2023-07-01",
+   "end": "2024-06-30",
+   "auto": true,
+   "renewal": "1年",
+   "notice": 3,
+   "pay": "月末締め翌々月10日払い",
+   "prices": [],
+   "revision": "単価は個別契約（注文書）で定める。",
+   "cap": null,
+   "bankClause": "乙が代金の振込先口座を変更するときは、変更日の30日前までに、届出印を押印した書面で甲に届け出なければならない。請求書の記載のみによる変更は認めない。"
+  }
+ ],
+ "invoices": [
+  {
+   "seq": 1,
+   "vendorId": "V01",
+   "layout": "A",
+   "file": "minato_seikyu_2611a.pdf",
+   "number": "MR-2611-0118",
+   "issueDate": "2026-11-30",
+   "dueDate": "2026-12-25",
+   "receivedAt": "2026-12-01 09:12",
+   "channel": "メール添付",
+   "poNo": "",
+   "contractNo": "C01",
+   "lines": [
+    {
+     "code": "MR-2T",
+     "name": "2t車 配送（市内）",
+     "qty": 22,
+     "unit": "便",
+     "price": 18000,
+     "amount": 396000,
+     "rate": 10
+    },
+    {
+     "code": "MR-4T",
+     "name": "4t車 配送（県内）",
+     "qty": 9,
+     "unit": "便",
+     "price": 26000,
+     "amount": 234000,
+     "rate": 10
+    }
+   ],
+   "base10": 630000,
+   "tax10": 63000,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 630000,
+   "total": 693000,
+   "reg": "T9977123356188",
+   "bank": {
+    "bank": "サンプル銀行",
+    "branch": "本店営業部",
+    "type": "普通",
+    "no": "7156731",
+    "holder": "ミナトロビン（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 2,
+   "vendorId": "V01",
+   "layout": "A",
+   "file": "minato_seikyu_2611b.pdf",
+   "number": "MR-2611-0119",
+   "issueDate": "2026-11-30",
+   "dueDate": "2026-12-25",
+   "receivedAt": "2026-12-01 09:12",
+   "channel": "メール添付",
+   "poNo": "",
+   "contractNo": "C01",
+   "lines": [
+    {
+     "code": "MR-CH",
+     "name": "チャーター便（10t）",
+     "qty": 3,
+     "unit": "便",
+     "price": 68000,
+     "amount": 204000,
+     "rate": 10
+    }
+   ],
+   "base10": 204000,
+   "tax10": 20400,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 204000,
+   "total": 224400,
+   "reg": "T9977123356188",
+   "bank": {
+    "bank": "サンプル銀行",
+    "branch": "本店営業部",
+    "type": "普通",
+    "no": "7156731",
+    "holder": "ミナトロビン（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 3,
+   "vendorId": "V01",
+   "layout": "A",
+   "file": "minato_seikyu_2611c.pdf",
+   "number": "MR-2611-0120",
+   "issueDate": "2026-11-30",
+   "dueDate": "2026-12-25",
+   "receivedAt": "2026-12-01 09:13",
+   "channel": "メール添付",
+   "poNo": "",
+   "contractNo": "C01",
+   "lines": [
+    {
+     "code": "MR-2T",
+     "name": "2t車 配送（市内）",
+     "qty": 6,
+     "unit": "便",
+     "price": 18000,
+     "amount": 108000,
+     "rate": 10
+    },
+    {
+     "code": "MR-4T",
+     "name": "4t車 配送（県内）",
+     "qty": 2,
+     "unit": "便",
+     "price": 26000,
+     "amount": 52000,
+     "rate": 10
+    }
+   ],
+   "base10": 160000,
+   "tax10": 16000,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 160000,
+   "total": 176000,
+   "reg": "T9977123356188",
+   "bank": {
+    "bank": "サンプル銀行",
+    "branch": "本店営業部",
+    "type": "普通",
+    "no": "7156731",
+    "holder": "ミナトロビン（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 4,
+   "vendorId": "V02",
+   "layout": "B",
+   "file": "kasane_2611_01.pdf",
+   "number": "KS-26110071",
+   "issueDate": "2026-11-25",
+   "dueDate": "2026-12-25",
+   "receivedAt": "2026-11-26 10:41",
+   "channel": "メール添付",
+   "poNo": "PO-2611-0001",
+   "contractNo": "",
+   "lines": [
+    {
+     "code": "PK-A3",
+     "name": "段ボール箱 A-3（10枚束）",
+     "qty": 120,
+     "unit": "束",
+     "price": 1200,
+     "amount": 144000,
+     "rate": 10
+    },
+    {
+     "code": "PK-SF",
+     "name": "ストレッチフィルム 500mm",
+     "qty": 40,
+     "unit": "巻",
+     "price": 2400,
+     "amount": 96000,
+     "rate": 10
+    },
+    {
+     "code": "PK-KT",
+     "name": "クラフトテープ 50mm",
+     "qty": 200,
+     "unit": "巻",
+     "price": 260,
+     "amount": 52000,
+     "rate": 10
+    }
+   ],
+   "base10": 292000,
+   "tax10": 29200,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 292000,
+   "total": 321200,
+   "reg": "T9950452635018",
+   "bank": {
+    "bank": "サンプル銀行",
+    "branch": "中央支店",
+    "type": "普通",
+    "no": "5627648",
+    "holder": "カサネコンポウシザイ（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 5,
+   "vendorId": "V02",
+   "layout": "B",
+   "file": "kasane_2611_02.pdf",
+   "number": "KS-26110084",
+   "issueDate": "2026-11-30",
+   "dueDate": "2026-12-25",
+   "receivedAt": "2026-12-01 11:05",
+   "channel": "メール添付",
+   "poNo": "PO-2611-0002",
+   "contractNo": "",
+   "lines": [
+    {
+     "code": "PK-B2",
+     "name": "段ボール箱 B-2（10枚束）",
+     "qty": 150,
+     "unit": "束",
+     "price": 980,
+     "amount": 147000,
+     "rate": 10
+    },
+    {
+     "code": "PK-AC",
+     "name": "エアキャップ 1200mm×42m",
+     "qty": 12,
+     "unit": "巻",
+     "price": 3600,
+     "amount": 43200,
+     "rate": 10
+    }
+   ],
+   "base10": 190200,
+   "tax10": 19020,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 190200,
+   "total": 209220,
+   "reg": "T9950452635018",
+   "bank": {
+    "bank": "サンプル銀行",
+    "branch": "中央支店",
+    "type": "普通",
+    "no": "5627648",
+    "holder": "カサネコンポウシザイ（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 6,
+   "vendorId": "V02",
+   "layout": "B",
+   "file": "kasane_2611_03.pdf",
+   "number": "KS-26110097",
+   "issueDate": "2026-11-30",
+   "dueDate": "2026-12-25",
+   "receivedAt": "2026-12-02 14:20",
+   "channel": "メール添付",
+   "poNo": "PO-2611-0003",
+   "contractNo": "",
+   "lines": [
+    {
+     "code": "PK-A3",
+     "name": "段ボール箱 A-3（10枚束）",
+     "qty": 200,
+     "unit": "束",
+     "price": 1250,
+     "amount": 250000,
+     "rate": 10
+    },
+    {
+     "code": "PK-SF",
+     "name": "ストレッチフィルム 500mm",
+     "qty": 30,
+     "unit": "巻",
+     "price": 2400,
+     "amount": 72000,
+     "rate": 10
+    },
+    {
+     "code": "PK-PL",
+     "name": "木製パレット 1100×1100",
+     "qty": 40,
+     "unit": "枚",
+     "price": 2900,
+     "amount": 116000,
+     "rate": 10
+    }
+   ],
+   "base10": 438000,
+   "tax10": 43800,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 438000,
+   "total": 481800,
+   "reg": "T9950452635018",
+   "bank": {
+    "bank": "サンプル銀行",
+    "branch": "中央支店",
+    "type": "普通",
+    "no": "5627648",
+    "holder": "カサネコンポウシザイ（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": "単価相違"
+  },
+  {
+   "seq": 7,
+   "vendorId": "V02",
+   "layout": "B",
+   "file": "kasane_2611_04.pdf",
+   "number": "KS-26110102",
+   "issueDate": "2026-11-30",
+   "dueDate": "2026-12-25",
+   "receivedAt": "2026-12-02 14:21",
+   "channel": "メール添付",
+   "poNo": "PO-2611-0004",
+   "contractNo": "",
+   "lines": [
+    {
+     "code": "PK-KT",
+     "name": "クラフトテープ 50mm",
+     "qty": 150,
+     "unit": "巻",
+     "price": 260,
+     "amount": 39000,
+     "rate": 10
+    },
+    {
+     "code": "PK-AC",
+     "name": "エアキャップ 1200mm×42m",
+     "qty": 8,
+     "unit": "巻",
+     "price": 3600,
+     "amount": 28800,
+     "rate": 10
+    }
+   ],
+   "base10": 67800,
+   "tax10": 6780,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 67800,
+   "total": 74580,
+   "reg": "T9950452635018",
+   "bank": {
+    "bank": "サンプル銀行",
+    "branch": "中央支店",
+    "type": "普通",
+    "no": "5627648",
+    "holder": "カサネコンポウシザイ（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 8,
+   "vendorId": "V03",
+   "layout": "C",
+   "file": "HP_invoice_1130_1.pdf",
+   "number": "HP-11-0871",
+   "issueDate": "2026-11-30",
+   "dueDate": "2027-01-10",
+   "receivedAt": "2026-12-03 08:55",
+   "channel": "メール添付",
+   "poNo": "PO-2611-0005",
+   "contractNo": "",
+   "lines": [
+    {
+     "code": "HN-BRG",
+     "name": "ベアリング 6204ZZ",
+     "qty": 400,
+     "unit": "個",
+     "price": 420,
+     "amount": 168000,
+     "rate": 10
+    },
+    {
+     "code": "HN-SEA",
+     "name": "オイルシール 25×40×7",
+     "qty": 600,
+     "unit": "個",
+     "price": 310,
+     "amount": 186000,
+     "rate": 10
+    },
+    {
+     "code": "HN-BLT",
+     "name": "六角ボルト M10×40（100本入）",
+     "qty": 30,
+     "unit": "箱",
+     "price": 1980,
+     "amount": 59400,
+     "rate": 10
+    }
+   ],
+   "base10": 413400,
+   "tax10": 41340,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 413400,
+   "total": 454740,
+   "reg": "T9966319589075",
+   "bank": {
+    "bank": "サンプル銀行",
+    "branch": "港町支店",
+    "type": "普通",
+    "no": "9218890",
+    "holder": "ホナミパーツコウギョウ（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 9,
+   "vendorId": "V03",
+   "layout": "C",
+   "file": "HP_invoice_1130_2.pdf",
+   "number": "HP-11-0872",
+   "issueDate": "2026-11-30",
+   "dueDate": "2027-01-10",
+   "receivedAt": "2026-12-03 08:55",
+   "channel": "メール添付",
+   "poNo": "PO-2611-0006",
+   "contractNo": "",
+   "lines": [
+    {
+     "code": "HN-SHF",
+     "name": "シャフト φ20×300",
+     "qty": 80,
+     "unit": "本",
+     "price": 2850,
+     "amount": 228000,
+     "rate": 10
+    },
+    {
+     "code": "HN-GER",
+     "name": "平歯車 M2 Z40",
+     "qty": 60,
+     "unit": "個",
+     "price": 3600,
+     "amount": 216000,
+     "rate": 10
+    }
+   ],
+   "base10": 444000,
+   "tax10": 44400,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 444000,
+   "total": 488400,
+   "reg": "T9966319589075",
+   "bank": {
+    "bank": "サンプル銀行",
+    "branch": "港町支店",
+    "type": "普通",
+    "no": "9218890",
+    "holder": "ホナミパーツコウギョウ（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 10,
+   "vendorId": "V03",
+   "layout": "C",
+   "file": "HP_invoice_1130_3.pdf",
+   "number": "HP-11-0873",
+   "issueDate": "2026-11-30",
+   "dueDate": "2027-01-10",
+   "receivedAt": "2026-12-03 08:56",
+   "channel": "メール添付",
+   "poNo": "PO-2611-0007",
+   "contractNo": "",
+   "lines": [
+    {
+     "code": "HN-CPL",
+     "name": "カップリング CJ-25",
+     "qty": 45,
+     "unit": "個",
+     "price": 4200,
+     "amount": 189000,
+     "rate": 10
+    },
+    {
+     "code": "HN-BRG",
+     "name": "ベアリング 6204ZZ",
+     "qty": 300,
+     "unit": "個",
+     "price": 420,
+     "amount": 126000,
+     "rate": 10
+    }
+   ],
+   "base10": 315000,
+   "tax10": 31500,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 315000,
+   "total": 346500,
+   "reg": "T9966319589075",
+   "bank": {
+    "bank": "サンプル銀行",
+    "branch": "港町支店",
+    "type": "普通",
+    "no": "9218890",
+    "holder": "ホナミパーツコウギョウ（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 11,
+   "vendorId": "V03",
+   "layout": "C",
+   "file": "HP_invoice_1130_4.pdf",
+   "number": "HP-11-0874",
+   "issueDate": "2026-11-30",
+   "dueDate": "2027-01-10",
+   "receivedAt": "2026-12-08 16:02",
+   "channel": "メール添付",
+   "poNo": "PO-2611-0008",
+   "contractNo": "",
+   "lines": [
+    {
+     "code": "HN-GER",
+     "name": "平歯車 M2 Z40",
+     "qty": 40,
+     "unit": "個",
+     "price": 3600,
+     "amount": 144000,
+     "rate": 10
+    },
+    {
+     "code": "HN-SHF",
+     "name": "シャフト φ20×300",
+     "qty": 50,
+     "unit": "本",
+     "price": 2850,
+     "amount": 142500,
+     "rate": 10
+    },
+    {
+     "code": "HN-SEA",
+     "name": "オイルシール 25×40×7",
+     "qty": 400,
+     "unit": "個",
+     "price": 310,
+     "amount": 124000,
+     "rate": 10
+    }
+   ],
+   "base10": 410500,
+   "tax10": 41050,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 410500,
+   "total": 451550,
+   "reg": "T9966319589075",
+   "bank": {
+    "bank": "みほん信用金庫",
+    "branch": "駅前支店",
+    "type": "普通",
+    "no": "4729385",
+    "holder": "ホナミパーツコウギョウ（カ"
+   },
+   "note": "振込先が変更になりました。今回のお支払いから、下記の口座へお振込みください。",
+   "resent": false,
+   "story": "振込先の変更"
+  },
+  {
+   "seq": 12,
+   "vendorId": "V04",
+   "layout": "A",
+   "file": "yunagi_inv_261130_A.pdf",
+   "number": "YD-2611-305",
+   "issueDate": "2026-11-30",
+   "dueDate": "2027-01-10",
+   "receivedAt": "2026-12-02 09:30",
+   "channel": "メール添付",
+   "poNo": "PO-2611-0009",
+   "contractNo": "",
+   "lines": [
+    {
+     "code": "YN-CBL",
+     "name": "VCTケーブル 2sq×4C（100m）",
+     "qty": 6,
+     "unit": "巻",
+     "price": 18600,
+     "amount": 111600,
+     "rate": 10
+    },
+    {
+     "code": "YN-BRK",
+     "name": "配線用遮断器 2P 20A",
+     "qty": 40,
+     "unit": "個",
+     "price": 2300,
+     "amount": 92000,
+     "rate": 10
+    },
+    {
+     "code": "YN-TRM",
+     "name": "圧着端子 R2-4（100個入）",
+     "qty": 30,
+     "unit": "袋",
+     "price": 650,
+     "amount": 19500,
+     "rate": 10
+    }
+   ],
+   "base10": 223100,
+   "tax10": 22310,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 223100,
+   "total": 245410,
+   "reg": "T9957538200678",
+   "bank": {
+    "bank": "みほん信用金庫",
+    "branch": "本店",
+    "type": "当座",
+    "no": "1794531",
+    "holder": "ユウナギデンザイ（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 13,
+   "vendorId": "V04",
+   "layout": "A",
+   "file": "yunagi_inv_261130_B.pdf",
+   "number": "YD-2611-306",
+   "issueDate": "2026-11-30",
+   "dueDate": "2027-01-10",
+   "receivedAt": "2026-12-02 09:31",
+   "channel": "メール添付",
+   "poNo": "PO-2611-0010",
+   "contractNo": "",
+   "lines": [
+    {
+     "code": "YN-LED",
+     "name": "LED投光器 50W",
+     "qty": 12,
+     "unit": "台",
+     "price": 12800,
+     "amount": 153600,
+     "rate": 10
+    },
+    {
+     "code": "YN-DCT",
+     "name": "配線ダクト 40×60（2m）",
+     "qty": 60,
+     "unit": "本",
+     "price": 1150,
+     "amount": 69000,
+     "rate": 10
+    }
+   ],
+   "base10": 222600,
+   "tax10": 22260,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 222600,
+   "total": 244860,
+   "reg": "T9957538200678",
+   "bank": {
+    "bank": "みほん信用金庫",
+    "branch": "本店",
+    "type": "当座",
+    "no": "1794531",
+    "holder": "ユウナギデンザイ（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 14,
+   "vendorId": "V04",
+   "layout": "A",
+   "file": "yunagi_inv_261130_C.pdf",
+   "number": "YD-2611-307",
+   "issueDate": "2026-11-30",
+   "dueDate": "2027-01-10",
+   "receivedAt": "2026-12-04 13:15",
+   "channel": "メール添付",
+   "poNo": "PO-2611-0011",
+   "contractNo": "",
+   "lines": [
+    {
+     "code": "YN-SW",
+     "name": "押しボタンスイッチ φ22",
+     "qty": 80,
+     "unit": "個",
+     "price": 1480,
+     "amount": 118400,
+     "rate": 10
+    },
+    {
+     "code": "YN-LED",
+     "name": "LED投光器 50W",
+     "qty": 6,
+     "unit": "台",
+     "price": 12800,
+     "amount": 76800,
+     "rate": 10
+    },
+    {
+     "code": "YN-BRK",
+     "name": "配線用遮断器 2P 20A",
+     "qty": 20,
+     "unit": "個",
+     "price": 2300,
+     "amount": 46000,
+     "rate": 10
+    }
+   ],
+   "base10": 241200,
+   "tax10": 24120,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 241200,
+   "total": 265320,
+   "reg": "T9957538200678",
+   "bank": {
+    "bank": "みほん信用金庫",
+    "branch": "本店",
+    "type": "当座",
+    "no": "1794531",
+    "holder": "ユウナギデンザイ（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": "検収なし"
+  },
+  {
+   "seq": 15,
+   "vendorId": "V04",
+   "layout": "A",
+   "file": "yunagi_inv_261130_D.pdf",
+   "number": "YD-2611-308",
+   "issueDate": "2026-11-30",
+   "dueDate": "2027-01-10",
+   "receivedAt": "2026-12-04 13:16",
+   "channel": "メール添付",
+   "poNo": "PO-2611-0012",
+   "contractNo": "",
+   "lines": [
+    {
+     "code": "YN-CBL",
+     "name": "VCTケーブル 2sq×4C（100m）",
+     "qty": 3,
+     "unit": "巻",
+     "price": 18600,
+     "amount": 55800,
+     "rate": 10
+    },
+    {
+     "code": "YN-TRM",
+     "name": "圧着端子 R2-4（100個入）",
+     "qty": 20,
+     "unit": "袋",
+     "price": 650,
+     "amount": 13000,
+     "rate": 10
+    }
+   ],
+   "base10": 68800,
+   "tax10": 6880,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 68800,
+   "total": 75680,
+   "reg": "T9957538200678",
+   "bank": {
+    "bank": "みほん信用金庫",
+    "branch": "本店",
+    "type": "当座",
+    "no": "1794531",
+    "holder": "ユウナギデンザイ（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 16,
+   "vendorId": "V05",
+   "layout": "E",
+   "file": "suzukaze_202611.pdf",
+   "number": "SZ-202611-01",
+   "issueDate": "2026-11-30",
+   "dueDate": "2026-12-25",
+   "receivedAt": "2026-12-01 15:40",
+   "channel": "メール添付",
+   "poNo": "",
+   "contractNo": "C03",
+   "lines": [
+    {
+     "code": "SZ-MON",
+     "name": "定期清掃（本社・工場事務棟）11月分",
+     "qty": 1,
+     "unit": "月",
+     "price": 180000,
+     "amount": 180000,
+     "rate": 10
+    }
+   ],
+   "base10": 180000,
+   "tax10": 18000,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 180000,
+   "total": 198000,
+   "reg": "T9902263124602",
+   "bank": {
+    "bank": "みほん信用金庫",
+    "branch": "中央支店",
+    "type": "普通",
+    "no": "4206802",
+    "holder": "スズカゼセイソウサービス（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 17,
+   "vendorId": "V05",
+   "layout": "E",
+   "file": "suzukaze_202611_spot.pdf",
+   "number": "SZ-202611-02",
+   "issueDate": "2026-11-30",
+   "dueDate": "2026-12-25",
+   "receivedAt": "2026-12-01 15:41",
+   "channel": "メール添付",
+   "poNo": "",
+   "contractNo": "C03",
+   "lines": [
+    {
+     "code": "SZ-WIN",
+     "name": "窓ガラス清掃（本社 1〜3階）",
+     "qty": 1,
+     "unit": "回",
+     "price": 64000,
+     "amount": 64000,
+     "rate": 10
+    }
+   ],
+   "base10": 64000,
+   "tax10": 6400,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 64000,
+   "total": 70400,
+   "reg": "T9902263124602",
+   "bank": {
+    "bank": "みほん信用金庫",
+    "branch": "中央支店",
+    "type": "普通",
+    "no": "4206802",
+    "holder": "スズカゼセイソウサービス（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 18,
+   "vendorId": "V06",
+   "layout": "B",
+   "file": "RSS_seikyu_2611.pdf",
+   "number": "RSS-26-1130",
+   "issueDate": "2026-11-30",
+   "dueDate": "2027-01-10",
+   "receivedAt": "2026-12-02 10:02",
+   "channel": "メール添付",
+   "poNo": "",
+   "contractNo": "C04",
+   "lines": [
+    {
+     "code": "RS-MON",
+     "name": "システム保守（月額）11月分",
+     "qty": 1,
+     "unit": "月",
+     "price": 250000,
+     "amount": 250000,
+     "rate": 10
+    }
+   ],
+   "base10": 250000,
+   "tax10": 25000,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 250000,
+   "total": 275000,
+   "reg": "T9973222713857",
+   "bank": {
+    "bank": "みほん信用金庫",
+    "branch": "駅前支店",
+    "type": "普通",
+    "no": "7347191",
+    "holder": "ルリボシシステムサポート（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 19,
+   "vendorId": "V06",
+   "layout": "B",
+   "file": "RSS_seikyu_2611_add.pdf",
+   "number": "RSS-26-1131",
+   "issueDate": "2026-11-30",
+   "dueDate": "2027-01-10",
+   "receivedAt": "2026-12-02 10:03",
+   "channel": "メール添付",
+   "poNo": "PO-2611-0013",
+   "contractNo": "",
+   "lines": [
+    {
+     "code": "RS-ADD",
+     "name": "ネットワーク機器 入替作業",
+     "qty": 1,
+     "unit": "式",
+     "price": 180000,
+     "amount": 180000,
+     "rate": 10
+    }
+   ],
+   "base10": 180000,
+   "tax10": 18000,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 180000,
+   "total": 198000,
+   "reg": "T9973222713857",
+   "bank": {
+    "bank": "みほん信用金庫",
+    "branch": "駅前支店",
+    "type": "普通",
+    "no": "7347191",
+    "holder": "ルリボシシステムサポート（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 20,
+   "vendorId": "V07",
+   "layout": "E",
+   "file": "mizukagami_invoice_2026-11.pdf",
+   "number": "MZK-INV-26110482",
+   "issueDate": "2026-11-30",
+   "dueDate": "2026-12-25",
+   "receivedAt": "2026-11-30 07:00",
+   "channel": "メール添付",
+   "poNo": "",
+   "contractNo": "C05",
+   "lines": [
+    {
+     "code": "MZ-ID",
+     "name": "クラウド勤怠 利用料 11月分",
+     "qty": 128,
+     "unit": "ID",
+     "price": 3000,
+     "amount": 384000,
+     "rate": 10
+    },
+    {
+     "code": "MZ-OPT",
+     "name": "電子申請オプション 11月分",
+     "qty": 1,
+     "unit": "月",
+     "price": 20000,
+     "amount": 20000,
+     "rate": 10
+    }
+   ],
+   "base10": 404000,
+   "tax10": 40400,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 404000,
+   "total": 444400,
+   "reg": "T9949044015106",
+   "bank": {
+    "bank": "サンプル銀行",
+    "branch": "本店営業部",
+    "type": "普通",
+    "no": "5928300",
+    "holder": "ミズカガミクラウド（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 21,
+   "vendorId": "V08",
+   "layout": "C",
+   "file": "sasabune_2611_somu.pdf",
+   "number": "SBS-2611-0217",
+   "issueDate": "2026-11-30",
+   "dueDate": "2027-01-10",
+   "receivedAt": "2026-12-03 11:20",
+   "channel": "メール添付",
+   "poNo": "",
+   "contractNo": "C06",
+   "lines": [
+    {
+     "code": "SB-RCP",
+     "name": "派遣料（受付）11月分",
+     "qty": 152,
+     "unit": "時間",
+     "price": 2800,
+     "amount": 425600,
+     "rate": 10
+    },
+    {
+     "code": "SB-ACC",
+     "name": "派遣料（経理事務）11月分",
+     "qty": 160,
+     "unit": "時間",
+     "price": 3100,
+     "amount": 496000,
+     "rate": 10
+    },
+    {
+     "code": "SB-OT",
+     "name": "時間外（経理事務）11月分",
+     "qty": 12,
+     "unit": "時間",
+     "price": 3875,
+     "amount": 46500,
+     "rate": 10
+    }
+   ],
+   "base10": 968100,
+   "tax10": 96810,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 968100,
+   "total": 1064910,
+   "reg": "T9928496292253",
+   "bank": {
+    "bank": "サンプル銀行",
+    "branch": "中央支店",
+    "type": "普通",
+    "no": "6853705",
+    "holder": "ササブネスタッフ（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 22,
+   "vendorId": "V08",
+   "layout": "C",
+   "file": "sasabune_2611_keiri.pdf",
+   "number": "SBS-2611-0218",
+   "issueDate": "2026-11-30",
+   "dueDate": "2027-01-10",
+   "receivedAt": "2026-12-03 11:21",
+   "channel": "メール添付",
+   "poNo": "",
+   "contractNo": "C06",
+   "lines": [
+    {
+     "code": "SB-ACC",
+     "name": "派遣料（経理事務）11月分",
+     "qty": 144,
+     "unit": "時間",
+     "price": 3100,
+     "amount": 446400,
+     "rate": 10
+    }
+   ],
+   "base10": 446400,
+   "tax10": 44640,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 446400,
+   "total": 491040,
+   "reg": "T9928496292253",
+   "bank": {
+    "bank": "サンプル銀行",
+    "branch": "中央支店",
+    "type": "普通",
+    "no": "6853705",
+    "holder": "ササブネスタッフ（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 23,
+   "vendorId": "V09",
+   "layout": "D",
+   "file": "hoshikage_1107.pdf",
+   "number": "HKG-1107-022",
+   "issueDate": "2026-11-25",
+   "dueDate": "2026-12-25",
+   "receivedAt": "2026-11-25 17:30",
+   "channel": "メール添付",
+   "poNo": "PO-2611-0014",
+   "contractNo": "",
+   "lines": [
+    {
+     "code": "HK-RICE",
+     "name": "精米 国産（10kg）",
+     "qty": 18,
+     "unit": "袋",
+     "price": 5200,
+     "amount": 93600,
+     "rate": 8
+    },
+    {
+     "code": "HK-CHK",
+     "name": "鶏もも肉（2kg）",
+     "qty": 24,
+     "unit": "パック",
+     "price": 2380,
+     "amount": 57120,
+     "rate": 8
+    },
+    {
+     "code": "HK-PRK",
+     "name": "豚ロース切り落とし（2kg）",
+     "qty": 16,
+     "unit": "パック",
+     "price": 2960,
+     "amount": 47360,
+     "rate": 8
+    },
+    {
+     "code": "HK-SAL",
+     "name": "塩鮭 切身（20切）",
+     "qty": 6,
+     "unit": "ケース",
+     "price": 3400,
+     "amount": 20400,
+     "rate": 8
+    },
+    {
+     "code": "HK-EGG",
+     "name": "鶏卵 L（10kg）",
+     "qty": 4,
+     "unit": "ケース",
+     "price": 3900,
+     "amount": 15600,
+     "rate": 8
+    },
+    {
+     "code": "HK-CAB",
+     "name": "キャベツ（10玉）",
+     "qty": 8,
+     "unit": "ケース",
+     "price": 2100,
+     "amount": 16800,
+     "rate": 8
+    },
+    {
+     "code": "HK-ONI",
+     "name": "玉ねぎ（20kg）",
+     "qty": 6,
+     "unit": "箱",
+     "price": 2600,
+     "amount": 15600,
+     "rate": 8
+    },
+    {
+     "code": "HK-CAR",
+     "name": "にんじん（10kg）",
+     "qty": 5,
+     "unit": "箱",
+     "price": 1980,
+     "amount": 9900,
+     "rate": 8
+    },
+    {
+     "code": "HK-POT",
+     "name": "じゃがいも（10kg）",
+     "qty": 5,
+     "unit": "箱",
+     "price": 2200,
+     "amount": 11000,
+     "rate": 8
+    },
+    {
+     "code": "HK-TOF",
+     "name": "豆腐 業務用（20丁）",
+     "qty": 10,
+     "unit": "ケース",
+     "price": 1600,
+     "amount": 16000,
+     "rate": 8
+    },
+    {
+     "code": "HK-MIS",
+     "name": "味噌（4kg）",
+     "qty": 4,
+     "unit": "個",
+     "price": 2450,
+     "amount": 9800,
+     "rate": 8
+    },
+    {
+     "code": "HK-SOY",
+     "name": "しょうゆ（18L）",
+     "qty": 2,
+     "unit": "缶",
+     "price": 4800,
+     "amount": 9600,
+     "rate": 8
+    },
+    {
+     "code": "HK-OIL",
+     "name": "食用油（16.5kg）",
+     "qty": 2,
+     "unit": "缶",
+     "price": 6900,
+     "amount": 13800,
+     "rate": 8
+    },
+    {
+     "code": "HK-MLK",
+     "name": "牛乳（1L×12）",
+     "qty": 12,
+     "unit": "ケース",
+     "price": 2640,
+     "amount": 31680,
+     "rate": 8
+    },
+    {
+     "code": "HK-NOD",
+     "name": "冷凍うどん（200g×40）",
+     "qty": 6,
+     "unit": "ケース",
+     "price": 3200,
+     "amount": 19200,
+     "rate": 8
+    },
+    {
+     "code": "HK-CUR",
+     "name": "カレールウ（1kg）",
+     "qty": 8,
+     "unit": "袋",
+     "price": 1350,
+     "amount": 10800,
+     "rate": 8
+    },
+    {
+     "code": "HK-DET",
+     "name": "食器用洗剤（18L）",
+     "qty": 2,
+     "unit": "缶",
+     "price": 4600,
+     "amount": 9200,
+     "rate": 10
+    },
+    {
+     "code": "HK-WRP",
+     "name": "業務用ラップ 30cm",
+     "qty": 10,
+     "unit": "本",
+     "price": 1280,
+     "amount": 12800,
+     "rate": 10
+    }
+   ],
+   "base10": 22000,
+   "tax10": 2200,
+   "base8": 398260,
+   "tax8": 31860,
+   "subtotal": 420260,
+   "total": 454320,
+   "reg": "T9932248006856",
+   "bank": {
+    "bank": "サンプル銀行",
+    "branch": "港町支店",
+    "type": "当座",
+    "no": "5536578",
+    "holder": "ホシカゲショクザイ（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 24,
+   "vendorId": "V09",
+   "layout": "D",
+   "file": "hoshikage_1114.pdf",
+   "number": "HKG-1114-023",
+   "issueDate": "2026-11-30",
+   "dueDate": "2026-12-25",
+   "receivedAt": "2026-12-01 08:10",
+   "channel": "メール添付",
+   "poNo": "PO-2611-0015",
+   "contractNo": "",
+   "lines": [
+    {
+     "code": "HK-RICE",
+     "name": "精米 国産（10kg）",
+     "qty": 20,
+     "unit": "袋",
+     "price": 5200,
+     "amount": 104000,
+     "rate": 8
+    },
+    {
+     "code": "HK-CHK",
+     "name": "鶏もも肉（2kg）",
+     "qty": 26,
+     "unit": "パック",
+     "price": 2380,
+     "amount": 61880,
+     "rate": 8
+    },
+    {
+     "code": "HK-PRK",
+     "name": "豚ロース切り落とし（2kg）",
+     "qty": 14,
+     "unit": "パック",
+     "price": 2960,
+     "amount": 41440,
+     "rate": 8
+    },
+    {
+     "code": "HK-SAL",
+     "name": "塩鮭 切身（20切）",
+     "qty": 8,
+     "unit": "ケース",
+     "price": 3400,
+     "amount": 27200,
+     "rate": 8
+    },
+    {
+     "code": "HK-EGG",
+     "name": "鶏卵 L（10kg）",
+     "qty": 4,
+     "unit": "ケース",
+     "price": 3900,
+     "amount": 15600,
+     "rate": 8
+    },
+    {
+     "code": "HK-CAB",
+     "name": "キャベツ（10玉）",
+     "qty": 9,
+     "unit": "ケース",
+     "price": 2100,
+     "amount": 18900,
+     "rate": 8
+    },
+    {
+     "code": "HK-ONI",
+     "name": "玉ねぎ（20kg）",
+     "qty": 6,
+     "unit": "箱",
+     "price": 2600,
+     "amount": 15600,
+     "rate": 8
+    },
+    {
+     "code": "HK-CAR",
+     "name": "にんじん（10kg）",
+     "qty": 6,
+     "unit": "箱",
+     "price": 1980,
+     "amount": 11880,
+     "rate": 8
+    },
+    {
+     "code": "HK-POT",
+     "name": "じゃがいも（10kg）",
+     "qty": 6,
+     "unit": "箱",
+     "price": 2200,
+     "amount": 13200,
+     "rate": 8
+    },
+    {
+     "code": "HK-TOF",
+     "name": "豆腐 業務用（20丁）",
+     "qty": 12,
+     "unit": "ケース",
+     "price": 1600,
+     "amount": 19200,
+     "rate": 8
+    },
+    {
+     "code": "HK-MIS",
+     "name": "味噌（4kg）",
+     "qty": 3,
+     "unit": "個",
+     "price": 2450,
+     "amount": 7350,
+     "rate": 8
+    },
+    {
+     "code": "HK-SOY",
+     "name": "しょうゆ（18L）",
+     "qty": 1,
+     "unit": "缶",
+     "price": 4800,
+     "amount": 4800,
+     "rate": 8
+    },
+    {
+     "code": "HK-MLK",
+     "name": "牛乳（1L×12）",
+     "qty": 12,
+     "unit": "ケース",
+     "price": 2640,
+     "amount": 31680,
+     "rate": 8
+    },
+    {
+     "code": "HK-NOD",
+     "name": "冷凍うどん（200g×40）",
+     "qty": 8,
+     "unit": "ケース",
+     "price": 3200,
+     "amount": 25600,
+     "rate": 8
+    },
+    {
+     "code": "HK-TEA",
+     "name": "麦茶ティーバッグ（50袋）",
+     "qty": 10,
+     "unit": "袋",
+     "price": 980,
+     "amount": 9800,
+     "rate": 8
+    },
+    {
+     "code": "HK-NOR",
+     "name": "焼のり（100枚）",
+     "qty": 4,
+     "unit": "袋",
+     "price": 1850,
+     "amount": 7400,
+     "rate": 8
+    },
+    {
+     "code": "HK-SPN",
+     "name": "冷凍ほうれん草（1kg×10）",
+     "qty": 6,
+     "unit": "ケース",
+     "price": 3800,
+     "amount": 22800,
+     "rate": 8
+    },
+    {
+     "code": "HK-BAN",
+     "name": "バナナ（13kg）",
+     "qty": 4,
+     "unit": "箱",
+     "price": 3300,
+     "amount": 13200,
+     "rate": 8
+    },
+    {
+     "code": "HK-YOG",
+     "name": "ヨーグルト（70g×48）",
+     "qty": 6,
+     "unit": "ケース",
+     "price": 2880,
+     "amount": 17280,
+     "rate": 8
+    },
+    {
+     "code": "HK-GLV",
+     "name": "使い捨て手袋（100枚）",
+     "qty": 12,
+     "unit": "箱",
+     "price": 680,
+     "amount": 8160,
+     "rate": 10
+    }
+   ],
+   "base10": 8160,
+   "tax10": 816,
+   "base8": 468810,
+   "tax8": 37504,
+   "subtotal": 476970,
+   "total": 515290,
+   "reg": "T9932248006856",
+   "bank": {
+    "bank": "サンプル銀行",
+    "branch": "港町支店",
+    "type": "当座",
+    "no": "5536578",
+    "holder": "ホシカゲショクザイ（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 25,
+   "vendorId": "V09",
+   "layout": "D",
+   "file": "hoshikage_1121.pdf",
+   "number": "HKG-1121-024",
+   "issueDate": "2026-11-30",
+   "dueDate": "2026-12-25",
+   "receivedAt": "2026-12-01 08:11",
+   "channel": "メール添付",
+   "poNo": "PO-2611-0016",
+   "contractNo": "",
+   "lines": [
+    {
+     "code": "HK-RICE",
+     "name": "精米 国産（10kg）",
+     "qty": 20,
+     "unit": "袋",
+     "price": 5200,
+     "amount": 104000,
+     "rate": 10
+    },
+    {
+     "code": "HK-CHK",
+     "name": "鶏もも肉（2kg）",
+     "qty": 28,
+     "unit": "パック",
+     "price": 2380,
+     "amount": 66640,
+     "rate": 10
+    },
+    {
+     "code": "HK-PRK",
+     "name": "豚ロース切り落とし（2kg）",
+     "qty": 16,
+     "unit": "パック",
+     "price": 2960,
+     "amount": 47360,
+     "rate": 8
+    },
+    {
+     "code": "HK-SAL",
+     "name": "塩鮭 切身（20切）",
+     "qty": 8,
+     "unit": "ケース",
+     "price": 3400,
+     "amount": 27200,
+     "rate": 8
+    },
+    {
+     "code": "HK-EGG",
+     "name": "鶏卵 L（10kg）",
+     "qty": 5,
+     "unit": "ケース",
+     "price": 3900,
+     "amount": 19500,
+     "rate": 8
+    },
+    {
+     "code": "HK-CAB",
+     "name": "キャベツ（10玉）",
+     "qty": 10,
+     "unit": "ケース",
+     "price": 2100,
+     "amount": 21000,
+     "rate": 10
+    },
+    {
+     "code": "HK-ONI",
+     "name": "玉ねぎ（20kg）",
+     "qty": 6,
+     "unit": "箱",
+     "price": 2600,
+     "amount": 15600,
+     "rate": 8
+    },
+    {
+     "code": "HK-CAR",
+     "name": "にんじん（10kg）",
+     "qty": 6,
+     "unit": "箱",
+     "price": 1980,
+     "amount": 11880,
+     "rate": 8
+    },
+    {
+     "code": "HK-POT",
+     "name": "じゃがいも（10kg）",
+     "qty": 6,
+     "unit": "箱",
+     "price": 2200,
+     "amount": 13200,
+     "rate": 8
+    },
+    {
+     "code": "HK-TOF",
+     "name": "豆腐 業務用（20丁）",
+     "qty": 12,
+     "unit": "ケース",
+     "price": 1600,
+     "amount": 19200,
+     "rate": 8
+    },
+    {
+     "code": "HK-MIS",
+     "name": "味噌（4kg）",
+     "qty": 4,
+     "unit": "個",
+     "price": 2450,
+     "amount": 9800,
+     "rate": 8
+    },
+    {
+     "code": "HK-SOY",
+     "name": "しょうゆ（18L）",
+     "qty": 2,
+     "unit": "缶",
+     "price": 4800,
+     "amount": 9600,
+     "rate": 8
+    },
+    {
+     "code": "HK-OIL",
+     "name": "食用油（16.5kg）",
+     "qty": 2,
+     "unit": "缶",
+     "price": 6900,
+     "amount": 13800,
+     "rate": 8
+    },
+    {
+     "code": "HK-MLK",
+     "name": "牛乳（1L×12）",
+     "qty": 14,
+     "unit": "ケース",
+     "price": 2640,
+     "amount": 36960,
+     "rate": 8
+    },
+    {
+     "code": "HK-NOD",
+     "name": "冷凍うどん（200g×40）",
+     "qty": 8,
+     "unit": "ケース",
+     "price": 3200,
+     "amount": 25600,
+     "rate": 8
+    },
+    {
+     "code": "HK-CUR",
+     "name": "カレールウ（1kg）",
+     "qty": 10,
+     "unit": "袋",
+     "price": 1350,
+     "amount": 13500,
+     "rate": 8
+    },
+    {
+     "code": "HK-TEA",
+     "name": "麦茶ティーバッグ（50袋）",
+     "qty": 8,
+     "unit": "袋",
+     "price": 980,
+     "amount": 7840,
+     "rate": 8
+    },
+    {
+     "code": "HK-NOR",
+     "name": "焼のり（100枚）",
+     "qty": 4,
+     "unit": "袋",
+     "price": 1850,
+     "amount": 7400,
+     "rate": 8
+    },
+    {
+     "code": "HK-SPN",
+     "name": "冷凍ほうれん草（1kg×10）",
+     "qty": 6,
+     "unit": "ケース",
+     "price": 3800,
+     "amount": 22800,
+     "rate": 8
+    },
+    {
+     "code": "HK-BAN",
+     "name": "バナナ（13kg）",
+     "qty": 5,
+     "unit": "箱",
+     "price": 3300,
+     "amount": 16500,
+     "rate": 8
+    },
+    {
+     "code": "HK-YOG",
+     "name": "ヨーグルト（70g×48）",
+     "qty": 6,
+     "unit": "ケース",
+     "price": 2880,
+     "amount": 17280,
+     "rate": 8
+    },
+    {
+     "code": "HK-DET",
+     "name": "食器用洗剤（18L）",
+     "qty": 2,
+     "unit": "缶",
+     "price": 4600,
+     "amount": 9200,
+     "rate": 10
+    },
+    {
+     "code": "HK-WRP",
+     "name": "業務用ラップ 30cm",
+     "qty": 8,
+     "unit": "本",
+     "price": 1280,
+     "amount": 10240,
+     "rate": 10
+    },
+    {
+     "code": "HK-GLV",
+     "name": "使い捨て手袋（100枚）",
+     "qty": 10,
+     "unit": "箱",
+     "price": 680,
+     "amount": 6800,
+     "rate": 10
+    },
+    {
+     "code": "HK-PPR",
+     "name": "ペーパータオル（200枚×40）",
+     "qty": 4,
+     "unit": "ケース",
+     "price": 3600,
+     "amount": 14400,
+     "rate": 10
+    }
+   ],
+   "base10": 232280,
+   "tax10": 23228,
+   "base8": 335020,
+   "tax8": 26801,
+   "subtotal": 567300,
+   "total": 617329,
+   "reg": "T9932248006856",
+   "bank": {
+    "bank": "サンプル銀行",
+    "branch": "港町支店",
+    "type": "当座",
+    "no": "5536578",
+    "holder": "ホシカゲショクザイ（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": "税率区分の誤り"
+  },
+  {
+   "seq": 26,
+   "vendorId": "V09",
+   "layout": "D",
+   "file": "hoshikage_1128.pdf",
+   "number": "HKG-1128-025",
+   "issueDate": "2026-11-30",
+   "dueDate": "2026-12-25",
+   "receivedAt": "2026-12-01 08:12",
+   "channel": "メール添付",
+   "poNo": "PO-2611-0017",
+   "contractNo": "",
+   "lines": [
+    {
+     "code": "HK-RICE",
+     "name": "精米 国産（10kg）",
+     "qty": 18,
+     "unit": "袋",
+     "price": 5200,
+     "amount": 93600,
+     "rate": 8
+    },
+    {
+     "code": "HK-CHK",
+     "name": "鶏もも肉（2kg）",
+     "qty": 22,
+     "unit": "パック",
+     "price": 2380,
+     "amount": 52360,
+     "rate": 8
+    },
+    {
+     "code": "HK-PRK",
+     "name": "豚ロース切り落とし（2kg）",
+     "qty": 16,
+     "unit": "パック",
+     "price": 2960,
+     "amount": 47360,
+     "rate": 8
+    },
+    {
+     "code": "HK-SAL",
+     "name": "塩鮭 切身（20切）",
+     "qty": 6,
+     "unit": "ケース",
+     "price": 3400,
+     "amount": 20400,
+     "rate": 8
+    },
+    {
+     "code": "HK-EGG",
+     "name": "鶏卵 L（10kg）",
+     "qty": 4,
+     "unit": "ケース",
+     "price": 3900,
+     "amount": 15600,
+     "rate": 8
+    },
+    {
+     "code": "HK-CAB",
+     "name": "キャベツ（10玉）",
+     "qty": 8,
+     "unit": "ケース",
+     "price": 2100,
+     "amount": 16800,
+     "rate": 8
+    },
+    {
+     "code": "HK-ONI",
+     "name": "玉ねぎ（20kg）",
+     "qty": 5,
+     "unit": "箱",
+     "price": 2600,
+     "amount": 13000,
+     "rate": 8
+    },
+    {
+     "code": "HK-CAR",
+     "name": "にんじん（10kg）",
+     "qty": 5,
+     "unit": "箱",
+     "price": 1980,
+     "amount": 9900,
+     "rate": 8
+    },
+    {
+     "code": "HK-POT",
+     "name": "じゃがいも（10kg）",
+     "qty": 6,
+     "unit": "箱",
+     "price": 2200,
+     "amount": 13200,
+     "rate": 8
+    },
+    {
+     "code": "HK-TOF",
+     "name": "豆腐 業務用（20丁）",
+     "qty": 10,
+     "unit": "ケース",
+     "price": 1600,
+     "amount": 16000,
+     "rate": 8
+    },
+    {
+     "code": "HK-MIS",
+     "name": "味噌（4kg）",
+     "qty": 3,
+     "unit": "個",
+     "price": 2450,
+     "amount": 7350,
+     "rate": 8
+    },
+    {
+     "code": "HK-MLK",
+     "name": "牛乳（1L×12）",
+     "qty": 12,
+     "unit": "ケース",
+     "price": 2640,
+     "amount": 31680,
+     "rate": 8
+    },
+    {
+     "code": "HK-NOD",
+     "name": "冷凍うどん（200g×40）",
+     "qty": 6,
+     "unit": "ケース",
+     "price": 3200,
+     "amount": 19200,
+     "rate": 8
+    },
+    {
+     "code": "HK-CUR",
+     "name": "カレールウ（1kg）",
+     "qty": 8,
+     "unit": "袋",
+     "price": 1350,
+     "amount": 10800,
+     "rate": 8
+    },
+    {
+     "code": "HK-SPN",
+     "name": "冷凍ほうれん草（1kg×10）",
+     "qty": 5,
+     "unit": "ケース",
+     "price": 3800,
+     "amount": 19000,
+     "rate": 8
+    },
+    {
+     "code": "HK-BAN",
+     "name": "バナナ（13kg）",
+     "qty": 4,
+     "unit": "箱",
+     "price": 3300,
+     "amount": 13200,
+     "rate": 8
+    },
+    {
+     "code": "HK-YOG",
+     "name": "ヨーグルト（70g×48）",
+     "qty": 6,
+     "unit": "ケース",
+     "price": 2880,
+     "amount": 17280,
+     "rate": 8
+    },
+    {
+     "code": "HK-PPR",
+     "name": "ペーパータオル（200枚×40）",
+     "qty": 3,
+     "unit": "ケース",
+     "price": 3600,
+     "amount": 10800,
+     "rate": 10
+    }
+   ],
+   "base10": 10800,
+   "tax10": 1080,
+   "base8": 416730,
+   "tax8": 33338,
+   "subtotal": 427530,
+   "total": 461948,
+   "reg": "T9932248006856",
+   "bank": {
+    "bank": "サンプル銀行",
+    "branch": "港町支店",
+    "type": "当座",
+    "no": "5536578",
+    "holder": "ホシカゲショクザイ（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 27,
+   "vendorId": "V10",
+   "layout": "A",
+   "file": "shiosai_seikyusho_42.pdf",
+   "number": "SS-2611-0042",
+   "issueDate": "2026-11-27",
+   "dueDate": "2026-12-25",
+   "receivedAt": "2026-11-28 10:15",
+   "channel": "メール添付",
+   "poNo": "PO-2611-0018",
+   "contractNo": "",
+   "lines": [
+    {
+     "code": "SS-CAT",
+     "name": "製品カタログ A4 16P",
+     "qty": 3000,
+     "unit": "部",
+     "price": 180,
+     "amount": 540000,
+     "rate": 10
+    },
+    {
+     "code": "SS-FLY",
+     "name": "展示会チラシ A4 両面",
+     "qty": 8000,
+     "unit": "枚",
+     "price": 9,
+     "amount": 72000,
+     "rate": 10
+    }
+   ],
+   "base10": 612000,
+   "tax10": 61200,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 612000,
+   "total": 673200,
+   "reg": "T9956683954242",
+   "bank": {
+    "bank": "みほん信用金庫",
+    "branch": "本店",
+    "type": "普通",
+    "no": "0304875",
+    "holder": "シオサイインサツ（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 28,
+   "vendorId": "V10",
+   "layout": "A",
+   "file": "shiosai_seikyusho_43.pdf",
+   "number": "SS-2611-0043",
+   "issueDate": "2026-11-27",
+   "dueDate": "2026-12-25",
+   "receivedAt": "2026-11-28 10:16",
+   "channel": "メール添付",
+   "poNo": "PO-2611-0019",
+   "contractNo": "",
+   "lines": [
+    {
+     "code": "SS-BIZ",
+     "name": "名刺（100枚）",
+     "qty": 60,
+     "unit": "箱",
+     "price": 1100,
+     "amount": 66000,
+     "rate": 10
+    },
+    {
+     "code": "SS-ENV",
+     "name": "社名入り封筒 長3",
+     "qty": 5000,
+     "unit": "枚",
+     "price": 18,
+     "amount": 90000,
+     "rate": 10
+    }
+   ],
+   "base10": 156000,
+   "tax10": 15600,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 156000,
+   "total": 171600,
+   "reg": "T9956683954242",
+   "bank": {
+    "bank": "みほん信用金庫",
+    "branch": "本店",
+    "type": "普通",
+    "no": "0304875",
+    "holder": "シオサイインサツ（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 29,
+   "vendorId": "V10",
+   "layout": "A",
+   "file": "scan_20261205_0931.pdf",
+   "number": "SS-2611-0042",
+   "issueDate": "2026-11-27",
+   "dueDate": "2026-12-25",
+   "receivedAt": "2026-12-05 09:31",
+   "channel": "郵送（スキャン）",
+   "poNo": "PO-2611-0018",
+   "contractNo": "",
+   "lines": [
+    {
+     "code": "SS-CAT",
+     "name": "製品カタログ A4 16P",
+     "qty": 3000,
+     "unit": "部",
+     "price": 180,
+     "amount": 540000,
+     "rate": 10
+    },
+    {
+     "code": "SS-FLY",
+     "name": "展示会チラシ A4 両面",
+     "qty": 8000,
+     "unit": "枚",
+     "price": 9,
+     "amount": 72000,
+     "rate": 10
+    }
+   ],
+   "base10": 612000,
+   "tax10": 61200,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 612000,
+   "total": 673200,
+   "reg": "T9956683954242",
+   "bank": {
+    "bank": "みほん信用金庫",
+    "branch": "本店",
+    "type": "普通",
+    "no": "0304875",
+    "holder": "シオサイインサツ（カ"
+   },
+   "note": "",
+   "resent": true,
+   "story": "二重請求"
+  },
+  {
+   "seq": 30,
+   "vendorId": "V10",
+   "layout": "A",
+   "file": "shiosai_seikyusho_44.pdf",
+   "number": "SS-2611-0044",
+   "issueDate": "2026-11-30",
+   "dueDate": "2026-12-25",
+   "receivedAt": "2026-12-02 16:45",
+   "channel": "メール添付",
+   "poNo": "PO-2611-0020",
+   "contractNo": "",
+   "lines": [
+    {
+     "code": "SS-FLY",
+     "name": "展示会チラシ A4 両面",
+     "qty": 5000,
+     "unit": "枚",
+     "price": 9,
+     "amount": 45000,
+     "rate": 10
+    },
+    {
+     "code": "SS-BIZ",
+     "name": "名刺（100枚）",
+     "qty": 20,
+     "unit": "箱",
+     "price": 1100,
+     "amount": 22000,
+     "rate": 10
+    }
+   ],
+   "base10": 67000,
+   "tax10": 6700,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 67000,
+   "total": 73700,
+   "reg": "T9956683954242",
+   "bank": {
+    "bank": "みほん信用金庫",
+    "branch": "本店",
+    "type": "普通",
+    "no": "0304875",
+    "holder": "シオサイインサツ（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 31,
+   "vendorId": "V11",
+   "layout": "E",
+   "file": "kagaribi_11gatsu.pdf",
+   "number": "KGB-1130-07",
+   "issueDate": "2026-11-30",
+   "dueDate": "2026-12-25",
+   "receivedAt": "2026-12-02 12:00",
+   "channel": "メール添付",
+   "poNo": "",
+   "contractNo": "C07",
+   "lines": [
+    {
+     "code": "KG-MON",
+     "name": "常駐警備（月額）11月分",
+     "qty": 1,
+     "unit": "月",
+     "price": 420000,
+     "amount": 420000,
+     "rate": 10
+    }
+   ],
+   "base10": 420000,
+   "tax10": 42000,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 420000,
+   "total": 462000,
+   "reg": "T9974550232425",
+   "bank": {
+    "bank": "みほん信用金庫",
+    "branch": "中央支店",
+    "type": "普通",
+    "no": "3757731",
+    "holder": "カガリビケイビホショウ（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 32,
+   "vendorId": "V11",
+   "layout": "E",
+   "file": "kagaribi_11gatsu_rinji.pdf",
+   "number": "KGB-1130-08",
+   "issueDate": "2026-11-30",
+   "dueDate": "2026-12-25",
+   "receivedAt": "2026-12-02 12:01",
+   "channel": "メール添付",
+   "poNo": "",
+   "contractNo": "C07",
+   "lines": [
+    {
+     "code": "KG-EVT",
+     "name": "臨時警備（工場見学会 11/14）",
+     "qty": 16,
+     "unit": "人時",
+     "price": 3200,
+     "amount": 51200,
+     "rate": 10
+    }
+   ],
+   "base10": 51200,
+   "tax10": 5120,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 51200,
+   "total": 56320,
+   "reg": "T9974550232425",
+   "bank": {
+    "bank": "みほん信用金庫",
+    "branch": "中央支店",
+    "type": "普通",
+    "no": "3757731",
+    "holder": "カガリビケイビホショウ（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 33,
+   "vendorId": "V12",
+   "layout": "B",
+   "file": "hoshikuzu_seikyu.pdf",
+   "number": "2026-031",
+   "issueDate": "2026-11-30",
+   "dueDate": "2026-12-25",
+   "receivedAt": "2026-12-07 21:48",
+   "channel": "メール添付",
+   "poNo": "PO-2611-0021",
+   "contractNo": "",
+   "lines": [
+    {
+     "code": "DS-BRO",
+     "name": "会社案内パンフレット デザイン一式",
+     "qty": 1,
+     "unit": "式",
+     "price": 150000,
+     "amount": 150000,
+     "rate": 10
+    },
+    {
+     "code": "DS-ILL",
+     "name": "製品イラスト",
+     "qty": 5,
+     "unit": "点",
+     "price": 12000,
+     "amount": 60000,
+     "rate": 10
+    }
+   ],
+   "base10": 210000,
+   "tax10": 21000,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 210000,
+   "total": 231000,
+   "reg": "",
+   "bank": {
+    "bank": "みほん信用金庫",
+    "branch": "駅前支店",
+    "type": "普通",
+    "no": "3735659",
+    "holder": "アトリエホシクズ　モリカワ　トオル"
+   },
+   "note": "",
+   "resent": false,
+   "story": "登録番号の記載なし"
+  },
+  {
+   "seq": 34,
+   "vendorId": "V13",
+   "layout": "E",
+   "file": "hinageshi_lease_2611.pdf",
+   "number": "HNG-L-2611-0093",
+   "issueDate": "2026-11-25",
+   "dueDate": "2026-12-25",
+   "receivedAt": "2026-11-26 09:00",
+   "channel": "メール添付",
+   "poNo": "",
+   "contractNo": "C08",
+   "lines": [
+    {
+     "code": "HN-MFP",
+     "name": "複合機 リース料 11月分",
+     "qty": 3,
+     "unit": "台",
+     "price": 38500,
+     "amount": 115500,
+     "rate": 10
+    }
+   ],
+   "base10": 115500,
+   "tax10": 11550,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 115500,
+   "total": 127050,
+   "reg": "T9934104671674",
+   "bank": {
+    "bank": "サンプル銀行",
+    "branch": "本店営業部",
+    "type": "普通",
+    "no": "3013079",
+    "holder": "ヒナゲシキキリース（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 35,
+   "vendorId": "V14",
+   "layout": "C",
+   "file": "nowaki_1130_01.pdf",
+   "number": "NWK-26-1188",
+   "issueDate": "2026-11-30",
+   "dueDate": "2027-01-10",
+   "receivedAt": "2026-12-03 14:22",
+   "channel": "メール添付",
+   "poNo": "PO-2611-0022",
+   "contractNo": "",
+   "lines": [
+    {
+     "code": "NW-CYL",
+     "name": "エアシリンダー φ32×100",
+     "qty": 24,
+     "unit": "本",
+     "price": 6800,
+     "amount": 163200,
+     "rate": 10
+    },
+    {
+     "code": "NW-VLV",
+     "name": "電磁弁 5ポート",
+     "qty": 30,
+     "unit": "個",
+     "price": 5400,
+     "amount": 162000,
+     "rate": 10
+    },
+    {
+     "code": "NW-FTG",
+     "name": "ワンタッチ継手 φ8（10個入）",
+     "qty": 40,
+     "unit": "袋",
+     "price": 1450,
+     "amount": 58000,
+     "rate": 10
+    }
+   ],
+   "base10": 383200,
+   "tax10": 38320,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 383200,
+   "total": 421520,
+   "reg": "T9963218520240",
+   "bank": {
+    "bank": "サンプル銀行",
+    "branch": "中央支店",
+    "type": "当座",
+    "no": "4261260",
+    "holder": "ノワキキコウ（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  },
+  {
+   "seq": 36,
+   "vendorId": "V14",
+   "layout": "F",
+   "file": "fax_20261203_1424.pdf",
+   "number": "NWK-26-1189",
+   "issueDate": "2026-11-30",
+   "dueDate": "2027-01-10",
+   "receivedAt": "2026-12-03 14:24",
+   "channel": "FAX",
+   "poNo": "PO-2611-0023",
+   "contractNo": "",
+   "lines": [
+    {
+     "code": "NW-SNS",
+     "name": "近接センサー M12",
+     "qty": 120,
+     "unit": "個",
+     "price": 3100,
+     "amount": 372000,
+     "rate": 10
+    },
+    {
+     "code": "NW-MTR",
+     "name": "ギアードモーター 0.4kW",
+     "qty": 2,
+     "unit": "台",
+     "price": 38000,
+     "amount": 76000,
+     "rate": 10
+    }
+   ],
+   "base10": 448000,
+   "tax10": 44800,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 448000,
+   "total": 492800,
+   "reg": "T9963218520240",
+   "bank": {
+    "bank": "サンプル銀行",
+    "branch": "中央支店",
+    "type": "当座",
+    "no": "4261260",
+    "holder": "ノワキキコウ（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": "数量相違"
+  },
+  {
+   "seq": 37,
+   "vendorId": "V14",
+   "layout": "A",
+   "file": "nowaki_1130_03.pdf",
+   "number": "NWK-26-1190",
+   "issueDate": "2026-11-30",
+   "dueDate": "2027-01-10",
+   "receivedAt": "2026-12-03 14:25",
+   "channel": "メール添付",
+   "poNo": "PO-2611-0024",
+   "contractNo": "",
+   "lines": [
+    {
+     "code": "NW-MTR",
+     "name": "ギアードモーター 0.4kW",
+     "qty": 4,
+     "unit": "台",
+     "price": 38000,
+     "amount": 152000,
+     "rate": 10
+    },
+    {
+     "code": "NW-FTG",
+     "name": "ワンタッチ継手 φ8（10個入）",
+     "qty": 30,
+     "unit": "袋",
+     "price": 1450,
+     "amount": 43500,
+     "rate": 10
+    }
+   ],
+   "base10": 195500,
+   "tax10": 19550,
+   "base8": 0,
+   "tax8": 0,
+   "subtotal": 195500,
+   "total": 215050,
+   "reg": "T9963218520240",
+   "bank": {
+    "bank": "サンプル銀行",
+    "branch": "中央支店",
+    "type": "当座",
+    "no": "4261260",
+    "holder": "ノワキキコウ（カ"
+   },
+   "note": "",
+   "resent": false,
+   "story": ""
+  }
+ ],
+ "others": [
+  {
+   "kind": "見積書",
+   "vendorId": "V06",
+   "file": "RSS_mitsumori_2027.pdf",
+   "number": "RSS-Q-2612-004",
+   "issueDate": "2026-12-04",
+   "receivedAt": "2026-12-04 17:05",
+   "channel": "メール添付",
+   "lines": [
+    [
+     "RS-MON",
+     "システム保守（月額）2027年4月〜",
+     "月",
+     12,
+     262500
+    ]
+   ],
+   "note": "2027年度の保守料のお見積りです。契約書第8条に基づき、月額を5％改定しております。"
+  },
+  {
+   "kind": "納品書",
+   "vendorId": "V04",
+   "file": "yunagi_nohin_1211.pdf",
+   "number": "YD-N-2612-118",
+   "issueDate": "2026-12-09",
+   "receivedAt": "2026-12-09 18:20",
+   "channel": "メール添付",
+   "lines": [
+    [
+     "YN-SW",
+     "押しボタンスイッチ φ22",
+     "個",
+     80,
+     null
+    ],
+    [
+     "YN-LED",
+     "LED投光器 50W",
+     "台",
+     6,
+     null
+    ],
+    [
+     "YN-BRK",
+     "配線用遮断器 2P 20A",
+     "個",
+     20,
+     null
+    ]
+   ],
+   "note": "12月11日に納品予定です（ご注文番号 PO-2611-0011）。"
+  }
+ ]
+}

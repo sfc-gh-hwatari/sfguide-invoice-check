@@ -1,0 +1,33 @@
+1:"$Sreact.fragment"
+2:"static/chunks/150-3970d983a2901fc8.js"
+3:"static/chunks/632-03a25703f1971799.js"
+4:"static/chunks/app/layout.sample-7b0aac5bc5a7be06.js"
+5:I[5806,["150","$2","632","$3","535","$4"],"SampleInstall"]
+6:I[8964,["150","$2","632","$3","535","$4"],"ThemeProvider"]
+7:I[1763,["150","$2","632","$3","535","$4"],"QueryProvider"]
+8:I[5960,["150","$2","632","$3","535","$4"],"AppShell"]
+9:I[7121,[],""]
+a:I[4581,[],""]
+10:I[484,[],"OutletBoundary"]
+11:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[484,[],"$13"]
+16:"MetadataBoundary"
+17:I[484,[],"$16"]
+19:I[7123,[],"default",1]
+:HL["/sfguide-invoice-check/try/_next/static/css/dbfe7ace8794e527.css","style"]
+:HL["/sfguide-invoice-check/try/_next/static/css/1aaa3fdb7c1f828e.css","style"]
+:HL["/sfguide-invoice-check/try/_next/static/css/a6f1c473e0eb6e52.css","style"]
+c:X
+e:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Lf",null,["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":false,"v":null}}]]
+d:[["children",{"s":{"n":"id","t":"d","k":"D017","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$c"},"c":"$Qe"}]]
+b:[["children",{"s":"invoices","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$c"},"c":"$Qd"}]]
+0:{"P":null,"c":["","invoices","D017",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/sfguide-invoice-check/try/_next/static/css/dbfe7ace8794e527.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/sfguide-invoice-check/try/_next/static/css/1aaa3fdb7c1f828e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/sfguide-invoice-check/try/_next/static/css/a6f1c473e0eb6e52.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ja","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"theme\")||\"light\";if(t===\"dark\"||(t===\"system\"&&matchMedia(\"(prefers-color-scheme: dark)\").matches))document.documentElement.classList.add(\"dark\")}catch(e){}"}}]}],["$","body",null,{"className":"min-h-screen antialiased","children":[["$","$L5",null,{}],["$","$L6",null,{"children":["$","$L7",null,{"children":["$","$L8",null,{"children":["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]]}]]}]]}],"p":false,"v":null},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":"$L15"}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":"$L18"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$19",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"bCiWCIfGis2rkbvprmcq-"}
+1a:"static/chunks/app/invoices/%5Bid%5D/page.sample-e786e5e4baf257b7.js"
+1b:I[6129,["150","$2","417","$1a"],"InvoiceView"]
+c:C
+f:["$","$L1b",null,{"docId":"D017"}]
+15:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1c:I[6869,[],"IconMark"]
+12:null
+18:[["$","title","0",{"children":"請求書チェック（サンプル版）"}],["$","meta","1",{"name":"description","content":"届いた請求書と契約書を AI_EXTRACT で読み取り、発注・検収・取引先マスタ・契約と照合して、例外だけを人が見る買掛金の業務アプリの例（合成データ・ブラウザだけで動くサンプル版）"}],["$","link","2",{"rel":"icon","href":"/sfguide-invoice-check/try/icon.svg"}],["$","$L1c","3",{}]]

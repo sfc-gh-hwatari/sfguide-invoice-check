@@ -1,0 +1,15 @@
+{
+  "name": "invoice-check-data",
+  "private": true,
+  "type": "module",
+  "description": "Generates the synthetic AP data (generate.mjs, no dependencies) and renders the invoice and contract PDFs (make-docs.mjs, Playwright).",
+  "scripts": {
+    "generate": "node generate.mjs",
+    "docs": "node make-docs.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/noto-sans-jp": "^5.3.2",
+    "@fontsource/noto-serif-jp": "^5.3.2",
+    "playwright": "1.65.2"
+  }
+}

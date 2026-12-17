@@ -1,0 +1,16 @@
+{
+  "name": "pack-tools",
+  "private": true,
+  "type": "module",
+  "description": "Checks and screenshots of the browser-only sample build (Playwright). Settings: pack.config.mjs.",
+  "scripts": {
+    "serve": "node serve-pages.mjs ../docs sfguide-invoice-check 4414",
+    "smoke": "node smoke.mjs",
+    "deeplink": "node deeplink.mjs",
+    "capture": "node capture-screenshots.mjs",
+    "facts": "node facts.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.65.2"
+  }
+}

@@ -1,0 +1,106 @@
+/* Shared print styles for the generated invoices and contracts (A4, full bleed). */
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #fff; }
+body { font-family: "Noto Sans JP", sans-serif; color: #1f2328; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 210mm; height: 297mm; padding: 16mm 15mm 14mm; position: relative; overflow: hidden; page-break-after: always; break-after: page; background: #fff; }
+.page:last-child { page-break-after: auto; break-after: auto; }
+.mincho { font-family: "Noto Serif JP", serif; }
+.num { font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+.muted { color: #5b6470; }
+.small { font-size: 8.5pt; }
+table { border-collapse: collapse; width: 100%; }
+.pg { position: absolute; bottom: 8mm; left: 0; right: 0; text-align: center; font-size: 8pt; color: #6b7280; }
+.seal { position: absolute; width: 17mm; height: 17mm; border: 2px solid #d03a2b; color: #d03a2b; border-radius: 2px; font-family: "Noto Serif JP", serif; font-size: 8pt; line-height: 1.05; display: flex; align-items: center; justify-content: center; text-align: center; padding: 1mm; opacity: .85; transform: rotate(-4deg); }
+.seal.round { border-radius: 50%; }
+.stamp-resent { position: absolute; top: 12mm; right: 60mm; border: 2.5px solid #c0392b; color: #c0392b; font-weight: 700; padding: 1mm 4mm; font-size: 14pt; transform: rotate(-8deg); letter-spacing: .3em; }
+
+/* A: classic grid */
+.A h1 { text-align: center; font-size: 22pt; letter-spacing: .6em; margin: 0 0 8mm; font-weight: 600; }
+.A .head { display: flex; justify-content: space-between; gap: 10mm; }
+.A .to { font-size: 11.5pt; white-space: nowrap; letter-spacing: -0.02em; border-bottom: 1px solid #333; padding-bottom: 1mm; margin-bottom: 3mm; }
+.A .meta td { padding: .6mm 2mm; font-size: 9.5pt; }
+.A .issuer { font-size: 9.5pt; line-height: 1.6; position: relative; min-width: 72mm; }
+.A .amount { margin: 6mm 0 5mm; border: 2px solid #333; display: inline-flex; align-items: baseline; gap: 6mm; padding: 2mm 6mm; font-size: 12pt; }
+.A .amount b { font-size: 18pt; }
+.A .lines th, .A .lines td { border: 1px solid #555; padding: 1.6mm 2mm; font-size: 9.5pt; }
+.A .lines th { background: #eef0f3; font-weight: 600; }
+.A .foot { display: flex; justify-content: space-between; gap: 8mm; margin-top: 5mm; }
+.A .bank { border: 1px solid #555; padding: 2.5mm 4mm; font-size: 9.5pt; line-height: 1.7; flex: 1; }
+.A .totals td { border: 1px solid #555; padding: 1.4mm 3mm; font-size: 9.5pt; }
+.A .totals td:first-child { background: #eef0f3; }
+
+/* B: modern band */
+.B .band { margin: -16mm -15mm 8mm; padding: 10mm 15mm 7mm; background: #24476b; color: #fff; display: flex; justify-content: space-between; align-items: flex-end; }
+.B .band h1 { margin: 0; font-size: 20pt; letter-spacing: .08em; font-weight: 600; }
+.B .band h1 small { display: block; font-size: 9pt; letter-spacing: .3em; opacity: .8; font-weight: 400; }
+.B .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; font-size: 9.5pt; line-height: 1.7; }
+.B .to { font-size: 12.5pt; font-weight: 600; }
+.B .kv { display: grid; grid-template-columns: 26mm 1fr; row-gap: .5mm; }
+.B .kv span:nth-child(odd) { color: #5b6470; }
+.B .total { margin: 6mm 0; padding: 3mm 5mm; background: #eef3f8; display: flex; justify-content: space-between; align-items: baseline; font-size: 11pt; }
+.B .total b { font-size: 17pt; color: #24476b; }
+.B .lines th { text-align: left; font-size: 8.5pt; color: #5b6470; border-bottom: 1.5px solid #24476b; padding: 1.5mm 2mm; font-weight: 600; }
+.B .lines td { padding: 2mm; font-size: 9.5pt; border-bottom: 1px solid #dde3ea; }
+.B .lines tr:nth-child(even) td { background: #f7f9fb; }
+.B .sum { width: 82mm; margin-left: auto; margin-top: 4mm; font-size: 9.5pt; }
+.B .sum td { padding: 1.2mm 2mm; }
+.B .sum tr.t td { border-top: 1.5px solid #24476b; font-weight: 700; font-size: 11pt; }
+.B .bank { margin-top: 7mm; font-size: 9pt; line-height: 1.7; border-left: 3px solid #24476b; padding-left: 4mm; }
+
+/* C: table left, vertical totals right */
+.C .top { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 3px double #333; padding-bottom: 3mm; }
+.C h1 { margin: 0; font-size: 19pt; font-weight: 700; letter-spacing: .3em; }
+.C .wrap { display: grid; grid-template-columns: 1fr 52mm; gap: 6mm; margin-top: 6mm; }
+.C .lines th { border-bottom: 1px solid #333; font-size: 8.5pt; padding: 1.5mm 1.5mm; text-align: left; }
+.C .lines td { border-bottom: 1px dotted #999; font-size: 9pt; padding: 1.8mm 1.5mm; }
+.C .vbox { border: 1.5px solid #333; }
+.C .vbox div { border-bottom: 1px solid #999; padding: 2mm 3mm; font-size: 8.5pt; }
+.C .vbox div b { display: block; font-size: 11pt; text-align: right; font-weight: 600; }
+.C .vbox div.total { background: #333; color: #fff; }
+.C .vbox div.total b { font-size: 14pt; }
+.C .side { font-size: 8.5pt; line-height: 1.7; margin-top: 5mm; }
+
+/* D: dense food invoice (may span 2 pages) */
+.D { font-size: 8.5pt; }
+.D h1 { margin: 0 0 4mm; font-size: 17pt; border-left: 6px solid #3d7a3a; padding-left: 3mm; }
+.D .head { display: flex; justify-content: space-between; line-height: 1.6; }
+.D .lines { margin-top: 4mm; }
+.D .lines th { background: #3d7a3a; color: #fff; padding: 1.3mm 1.5mm; font-weight: 600; font-size: 8pt; }
+.D .lines td { padding: 1.15mm 1.5mm; border-bottom: 1px solid #d7e2d5; font-size: 8.5pt; }
+.D .sum { width: 95mm; margin: 4mm 0 0 auto; }
+.D .sum td { padding: 1.1mm 2mm; border-bottom: 1px solid #d7e2d5; }
+.D .sum tr.t td { font-weight: 700; font-size: 10.5pt; border-bottom: 2px solid #3d7a3a; }
+.D .bank { margin-top: 5mm; line-height: 1.6; }
+
+/* E: monthly service letter */
+.E h1 { text-align: center; font-size: 20pt; letter-spacing: .5em; margin: 2mm 0 10mm; font-weight: 500; }
+.E .head { display: flex; justify-content: space-between; font-size: 10pt; line-height: 1.8; }
+.E .to { font-size: 13pt; }
+.E .lead { margin: 8mm 0 4mm; font-size: 10pt; }
+.E .big { font-size: 12pt; border-bottom: 2px solid #333; display: inline-block; padding: 0 10mm 1mm 0; margin-bottom: 6mm; }
+.E .big b { font-size: 17pt; margin-left: 6mm; }
+.E .lines th, .E .lines td { border: 1px solid #777; padding: 2.2mm 2.5mm; font-size: 10pt; }
+.E .lines th { background: #f3f3f3; font-weight: 500; }
+.E .bank { margin-top: 8mm; font-size: 10pt; line-height: 1.9; }
+
+/* F: FAX-like form (rendered, then degraded into an image-only PDF) */
+.F { font-family: "Noto Serif JP", serif; }
+.F .faxhead { position: absolute; top: 5mm; left: 10mm; right: 10mm; font-family: "Courier New", monospace; font-size: 8pt; display: flex; justify-content: space-between; }
+.F h1 { text-align: center; font-size: 21pt; letter-spacing: 1em; margin: 6mm 0 6mm; border-bottom: 2px solid #000; padding-bottom: 2mm; }
+.F .head { display: flex; justify-content: space-between; font-size: 10.5pt; line-height: 1.9; }
+.F .lines th, .F .lines td { border: 1.5px solid #000; padding: 2.4mm 2mm; font-size: 10.5pt; }
+.F .hand { font-family: "Noto Sans JP", sans-serif; font-weight: 700; }
+.F .sum td { border: 1.5px solid #000; padding: 2mm 3mm; font-size: 10.5pt; }
+
+/* Contracts */
+.K { font-family: "Noto Serif JP", serif; font-size: 10.2pt; line-height: 1.85; padding: 22mm 22mm 18mm; }
+.K h1 { text-align: center; font-size: 17pt; letter-spacing: .3em; margin: 0 0 9mm; font-weight: 600; }
+.K h2 { font-size: 10.6pt; margin: 4mm 0 0; font-weight: 600; }
+.K p { margin: 0; text-indent: 1em; }
+.K ol { margin: 0; padding-left: 2.2em; }
+.K .prices th, .K .prices td { border: 1px solid #444; padding: 1.5mm 3mm; font-size: 9.8pt; }
+.K .prices th { background: #f1f1f1; font-weight: 600; }
+.K .sign { margin-top: 10mm; display: grid; grid-template-columns: 1fr 1fr; gap: 10mm; }
+.K .sign div { position: relative; line-height: 2; }
+.K .hdr { position: absolute; top: 10mm; right: 22mm; font-size: 8pt; color: #666; }
